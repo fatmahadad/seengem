@@ -1,0 +1,1844 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>See Jim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+</head>
+<body class="bg-white">
+  <div id="root" class="min-h-screen flex flex-col">
+    <div class="Toastify"></div>
+<header class="w-full">
+  <div class="bg-[#EFEFEF] py-2.5 sm:py-4 relative">
+    <div class="px-4 sm:px-5 4xl:px-10">
+      <div class="flex justify-between items-center md:text-lg xl:text-xl 2xl:text-2xl 4xl:text-3xl w-full">
+        <div class="flex items-center gap-4 2xl:gap-16 4xl:gap-20">
+          <a class="w-8 sm:w-14 2xl:w-20 4xl:w-24 h-14 2xl:h-20 4xl:h-24 grid place-content-center" href="index.html">
+            <img src="images/orangelogo-Dj91yT6V.svg" alt="sim jeem Logo">
+          </a>
+          <button id="menu-btn" type="button" class="block md:hidden">
+            <img src="images/mnue.svg" class="min-w-6 sm:min-w-8" alt="Menu Icon">
+          </button>
+         <nav class="hidden md:block">
+  <ul class="flex font-bold items-center gap-3 lg:gap-5">
+    <li>
+      <a href="conect.html" class="relative group">
+        <span class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+           تواصل معنا
+        </span>
+      </a>
+    </li>
+    <li class="hidden">
+      <a href="/" class="relative group">
+        <span class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+          Our Story
+        </span>
+      </a>
+    </li>
+    <li>
+      <a href="seenkds.html" class="relative group">
+        <span class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+         واجهة الأطفال
+        </span>
+      </a>
+    </li>
+  </ul>
+</nav>
+        </div>
+        <div class="flex items-center">
+          <a class="whitespace-nowrap font-bold text-gray-700 hover:text-orange-600 transition" href="login.html">دخول</a>
+        </div>
+  </div> </div></div>
+  <div id="nav-menu" class="hidden flex-col space-y-3 bg-white shadow-lg p-4 absolute top-full right-0 w-48">
+    <a class="block nav-link" href="/start-game">Play</a>
+    <a class="block nav-link" href="/contact-us">Contact Us</a>
+    <a class="block nav-link font-bold text-gray-700 hover:text-orange-600 transition" href="/login">دخول</a>
+  </div>
+</header>
+<!--  سيكشن البانر -->
+<section>
+  <div class="relative h-[700px] w-full bg-cover bg-center bg-no-repeat 
+              [clip-path:ellipse(130%_100%_at_50%_0%)]"
+      style="background-image: url('images/Sen-Student.webp');">
+    <div class="absolute inset-0 flex flex-col items-center justify-start px-4 text-center pt-24">
+      <img 
+        src="images/student.webp" 
+        alt="Middle Image" 
+        class="h-52 w-auto sm:h-60 md:h-72 lg:h-80">
+      <div class="flex flex-col items-center mt-24">
+        <div class="flex justify-center gap-6">
+          <button class="bg-white w-24 h-24 sm:w-28 sm:h-28 rounded-full flex justify-center items-center shadow-lg">
+           <a href="play.html"><img src="images/fiftyone.svg" alt="btn icon" class="w-14 h-14 sm:w-16 sm:h-16"></a> 
+          </button>
+          <button class="bg-[#FF760D] w-24 h-24 sm:w-28 sm:h-28 rounded-full shadow-lg flex justify-center items-center">
+            <a href="login.html"><span class="text-white font-bold text-lg sm:text-xl">العابي</span></a>
+          </button>
+          <button class=" w-24 h-24 sm:w-28 sm:h-28 rounded-full flex justify-center items-center ">
+           <a href="seenkds.html"><img src="images/seenkidesTw.png" alt="btn icon" class="w-50 h-50 sm:w-50 sm:h-50"></a> 
+          </button>
+        </div>
+        <a href="#games-section" 
+           title="Go to game section"
+           class="w-14 sm:w-20 h-14 sm:h-20 cursor-pointer bg-white rounded-full mt-10 sm:mt-14 
+                  grid place-content-center shadow-[0px_3px_6px_#00000029] animate-bounce">
+          <img src="images/arrow-down.svg"
+               alt="Go to Down section"
+               class="w-5 sm:w-8">
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر المرحلة الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار مرحلة دراسية من بين المراحل التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="flex flex-1 flex-wrap flex-row justify-center 2xl:gap-9 md:gap-6 gap-4 md:gap-y-9 gap-y-8 2xl:max-w-[80%] xl:max-w-[77%] max-w-full w-full mx-auto ">
+
+  <!-- زر 1 -->
+  <button onclick="showContent(1,this)" class="option bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] w-full 
+    lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+    max-w-[calc(50%-8px)] 4xl:px-8 px-4 4xl:py-12 py-10 aspect-square 
+    flex items-center justify-center 4xl:border-[5px] border-[3px] border-transparent ">
+    <figure class="4xl:h-28 2xl:h-20 sm:h-16 h-16 m-auto text-center flex justify-center items-center grayscale transition-all duration-300">
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749687145-303305471.png" class="h-full w-full object-contain">
+    </figure>
+  </button>
+
+  <!-- زر 2 -->
+  <button onclick="showContent(2,this)" class="option bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] w-full 
+    lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+    max-w-[calc(50%-8px)] 4xl:px-8 px-4 4xl:py-12 py-10 aspect-square 
+    flex items-center justify-center 4xl:border-[5px] border-[3px] border-transparent ">
+    <figure class="4xl:h-28 2xl:h-20 sm:h-16 h-16 m-auto text-center flex justify-center items-center grayscale transition-all duration-300">
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749676236-12983062.png" class="h-full w-full object-contain">
+    </figure>
+  </button>
+
+  <!-- زر 3 -->
+  <button onclick="showContent(3,this)" class="option bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] w-full 
+    lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+    max-w-[calc(50%-8px)] 4xl:px-8 px-4 4xl:py-12 py-10 aspect-square 
+    flex items-center justify-center 4xl:border-[5px] border-[3px] border-transparent ">
+    <figure class="4xl:h-28 2xl:h-20 sm:h-16 h-16 m-auto text-center flex justify-center items-center grayscale transition-all duration-300">
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749662569-276827372.png" class="h-full w-full object-contain">
+    </figure>
+  </button>
+
+  <!-- زر 4 -->
+  <button onclick="showContent(4,this)" class="option bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] w-full 
+    lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+    max-w-[calc(50%-8px)] 4xl:px-8 px-4 4xl:py-12 py-10 aspect-square 
+    flex items-center justify-center 4xl:border-[5px] border-[3px] border-transparent ">
+    <figure class="4xl:h-28 2xl:h-20 sm:h-16 h-16 m-auto text-center flex justify-center items-center grayscale transition-all duration-300">
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749647415-765865636.png" class="h-full w-full object-contain">
+    </figure>
+  </button>
+
+  <!-- زر 5 -->
+  <button onclick="showContent(5,this)" class="option bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] w-full 
+    lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+    max-w-[calc(50%-8px)] 4xl:px-8 px-4 4xl:py-12 py-10 aspect-square 
+    flex items-center justify-center 4xl:border-[5px] border-[3px] border-transparent ">
+    <figure class="4xl:h-28 2xl:h-20 sm:h-16 h-16 m-auto text-center flex justify-center items-center grayscale transition-all duration-300">
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749635650-657963229.png" class="h-full w-full object-contain">
+    </figure>
+  </button>
+
+  <!-- زر 6 -->
+  <button onclick="showContent(6,this)" class="option bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] w-full 
+    lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+    max-w-[calc(50%-8px)] 4xl:px-8 px-4 4xl:py-12 py-10 aspect-square 
+    flex items-center justify-center 4xl:border-[5px] border-[3px] border-transparent ">
+    <figure class="4xl:h-28 2xl:h-20 sm:h-16 h-16 m-auto text-center flex justify-center items-center grayscale transition-all duration-300">
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749623953-574439172.png" class="h-full w-full object-contain">
+    </figure>
+  </button>
+
+  <!-- زر 7 -->
+  <button onclick="showContent(7,this)" class="option bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] w-full 
+    lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+    max-w-[calc(50%-8px)] 4xl:px-8 px-4 4xl:py-12 py-10 aspect-square 
+    flex items-center justify-center 4xl:border-[5px] border-[3px] border-transparent ">
+    <figure class="4xl:h-28 2xl:h-20 sm:h-16 h-16 m-auto text-center flex justify-center items-center grayscale transition-all duration-300">
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749612810-84384175.png" class="h-full w-full object-contain">
+    </figure>
+  </button>
+</div>
+
+<!-- المحتوى اللي هيتغير -->
+<div id="content" class="mt-8 text-center text-lg font-bold text-gray-700">
+  اختار زر علشان يظهر المحتوى
+</div>
+
+<script>
+  function showContent(num, btn) {
+    // رجّع كل الأزرار Grayscale
+    document.querySelectorAll('.option figure').forEach(fig => {
+      fig.classList.add('grayscale');
+    });
+
+    // خلي الزر اللي اتضغط عليه ملون
+    if (btn) {
+      btn.querySelector('figure').classList.remove('grayscale');
+    }
+
+    // غيّر المحتوى
+    const content = document.getElementById('content');
+    switch (num) {
+      case 1: 
+        content.innerHTML = `
+<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      
+      <!-- بطاقة 1 -->
+      <button onclick="showSemester(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale" disabled>
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+
+      <!-- بطاقة 2 -->
+      <button onclick="showSemester(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+
+    </div>
+  </div>
+</section>`;
+        break;
+
+      case 2: 
+        content.innerHTML = `
+<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      
+      <!-- بطاقة 1 -->
+      <button onclick="showSemester1(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale" disabled>
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+
+      <!-- بطاقة 2 -->
+      <button onclick="showSemester1(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+
+    </div>
+  </div>
+</section>`;
+        break;
+
+      case 3: 
+        content.innerHTML = `
+<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      
+      <!-- بطاقة 1 -->
+      <button onclick="showSemester2(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale" disabled>
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+
+      <!-- بطاقة 2 -->
+      <button onclick="showSemester2(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+
+    </div>
+  </div>
+</section>`; 
+        break;
+
+     case 4: 
+        content.innerHTML = `
+<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      
+      <!-- بطاقة 1 -->
+      <button onclick="showSemester3(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale" disabled>
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+
+      <!-- بطاقة 2 -->
+      <button onclick="showSemester3(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+
+    </div>
+  </div>
+</section>`; 
+        break;
+
+case 5: 
+        content.innerHTML = `
+<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      
+      <!-- بطاقة 1 -->
+      <button onclick="showSemester4(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale" disabled>
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+
+      <!-- بطاقة 2 -->
+      <button onclick="showSemester4(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+
+    </div>
+  </div>
+</section>`; 
+        break;
+
+case 6: 
+        content.innerHTML = `
+<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center ">اختر التخصص </h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      
+<!-- بطاقة 1 -->
+<button onclick="showSemester5(1)" 
+  class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+  w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+  max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+  4xl:border-[5px] border-[3px] border-transparent aspect-square">
+  <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+    leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+    absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+  <figure class="text-center flex flex-col justify-center items-center">
+    <img src="images/القسم العلمى.png" 
+         class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+    <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+      2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+     القسم العلمى
+    </figcaption>
+  </figure>
+</button>
+
+<!-- بطاقة 2 -->
+<button onclick="showSemester5(2)" 
+  class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+  w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+  max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+  4xl:border-[5px] border-[3px] border-transparent aspect-square">
+  <figure class="text-center flex flex-col justify-center items-center">
+    <img src="images/القسم الادبي.png" 
+         class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+    <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+      2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+     القسم الادبي
+    </figcaption>
+  </figure>
+</button>
+    </div>
+  </div>
+</section>`; 
+        break;  
+        
+case 7: 
+        content.innerHTML = `
+<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center ">اختر التخصص </h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      
+<!-- بطاقة 1 -->
+<button onclick="showSemester6(1)" 
+  class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+  w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+  max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+  4xl:border-[5px] border-[3px] border-transparent aspect-square">
+  <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+    leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+    absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+  <figure class="text-center flex flex-col justify-center items-center">
+    <img src="images/القسم العلمى.png" 
+         class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+    <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+      2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+     القسم العلمى
+    </figcaption>
+  </figure>
+</button>
+
+<!-- بطاقة 2 -->
+<button onclick="showSemester6(2)" 
+  class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+  w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+  max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+  4xl:border-[5px] border-[3px] border-transparent aspect-square">
+  <figure class="text-center flex flex-col justify-center items-center">
+    <img src="images/القسم الادبي.png" 
+         class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+    <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+      2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+     القسم الادبي
+    </figcaption>
+  </figure>
+</button>
+    </div>
+  </div>
+</section>`; 
+        break;        
+
+    }
+  }
+
+  // دالة لما أضغط على بطاقة من داخل الفصول
+  function showSemester(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+      <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+   <div class="bg-gray-100 rounded-3xl w-36 flex flex-col items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/التربية الإسلامية.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full" height="180" width="144" />
+      <p class="text-center text-black text-sm mt-2 font-semibold">التربية الإسلامية</p>
+      <a href="islamic6.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 mt-2 text-center block">اختر</a>
+    </div>
+    <!-- Card 2 -->
+     <div class="bg-gray-100 rounded-3xl w-36 flex flex-col items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/الإجتماعيات.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full" height="180" width="144" />
+      <p class="text-center text-black text-sm mt-2 font-semibold">الاجتماعيات</p>
+      <a href="social6.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 mt-2 text-center block">اختر</a>
+    </div>
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 flex flex-col items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/اللغة الإنجليزية.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full" height="180" width="144" />
+      <p class="text-center text-black text-sm mt-2 font-semibold">اللغة الإنجليزية</p>
+      <a href="english6.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 mt-2 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 flex flex-col items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/اللغة العربية.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full" height="180" width="144" />
+      <p class="text-center text-black text-sm mt-2 font-semibold">اللغة العربية</p>
+      <a href="arabic6.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 mt-2 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <!-- Row 2 with 2 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <div class="bg-gray-100 rounded-3xl w-36 flex flex-col items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/علوم.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full" height="180" width="144" />
+      <p class="text-center text-black text-sm mt-2 font-semibold">علوم</p>
+      <a href="science6.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 mt-2 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <div class="bg-gray-100 rounded-3xl w-36 flex flex-col items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/الرياضيات.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full" height="180" width="144" />
+      <p class="text-center text-black-700 text-sm mt-2 font-semibold">الرياضيات</p>
+      <a href="math6.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 mt-2 text-center block">اختر</a>
+    </div>
+  </div>
+</div>`;        
+
+    }
+  }
+
+   // دالة لما أضغط على بطاقة من داخل الفصول
+  function showSemester1(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/التربيه الاسلاميه 7.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">التربية الإسلامية</p>
+      <a href="islamic7.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/الاجتمعيات7.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الاجتماعيات</p>
+      <a href="social7.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1738484313035-892038020.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة الإنجليزية</p>
+      <a href="english7.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1738484267156-238174349.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="arabic7.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <!-- Row 2 with 2 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1738484498947-375918089.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">علوم</p>
+      <a href="science7.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1738484464815-184654760.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الرياضيات</p>
+      <a href="math7.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+</div>
+`;
+    }
+    
+  }
+
+
+
+  
+   // دالة لما أضغط على بطاقة من داخل الفصول
+  function showSemester2(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/دين 8.jpeg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">التربية الإسلامية</p>
+      <a href="islamic8.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/الاجتمعات8.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الاجتماعيات</p>
+      <a href="social8.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/انجليزى8.jpeg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة الإنجليزية</p>
+      <a href="english8.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/عربي8.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="arabic8.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <!-- Row 2 with 2 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/علوم8.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">علوم</p>
+      <a href="science8.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/رياضه8.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الرياضيات</p>
+      <a href="math8.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+</div>
+`;
+    }
+    
+  }
+
+
+     // دالة لما أضغط على بطاقة من داخل الفصول
+  function showSemester3(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/دين9.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">التربية الإسلامية</p>
+      <a href="islamic9.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/الاجتمعات9.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الاجتماعيات</p>
+      <a href="social9.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/انجليزى9.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة الإنجليزية</p>
+      <a href="english9.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/عربي9.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="arabic9.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <!-- Row 2 with 2 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/علوم9.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">علوم</p>
+      <a href="science9.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/رياضه 9.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الرياضيات</p>
+      <a href="math9.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+</div>
+`;
+    }
+    }
+
+// دالة لما أضغط على بطاقة من داخل الفصول
+  function showSemester4(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+      <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/اللغه العربيه10.jpg" alt="" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية </p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/انجليزى10.jpg" alt="  " class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة الانجيليزيه</p>
+      <a href="english10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/دين10.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">التربية الاسلاميه</p>
+      <a href="islamc10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/فيزيا10.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">فيزياء </p>
+      <a href="phasic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/كيميا10.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">كيمياء</p>
+      <a href="kemcal10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/احياء10.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الاحياء</p>
+      <a href="ahya10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/رياضه10.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الريضيات</p>
+      <a href="math10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <!-- Card 6 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="images/تاريخ الكويت10.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">تاريخ الكويت</p>
+      <a href="social10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+</div>`;  
+}}
+
+
+// دالة لما أضغط على بطاقة من داخل الفصول علمى
+  function showSemester5(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = `<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      <!-- بطاقة 1 -->
+      <button onclick="showSemesterE1(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale" disabled>
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+      <!-- بطاقة 2 -->
+      <button onclick="showSemesterA1(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+    </div>
+  </div>
+</section>`;
+    } else if (num === 2) {
+      content.innerHTML = `
+      <section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      <!-- بطاقة 1 -->
+      <button onclick="showSemesterE2(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale" disabled>
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+      <!-- بطاقة 2 -->
+      <button onclick="showSemesterA2(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+    </div>
+  </div>
+</section>`;  
+}}
+
+// دالة لما أضغط على بطاقة من داخل الفصول الفاصل الثانى علمى
+  function showSemesterA1(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+      <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736832770729-933814090.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="islamic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736833118414-225845419.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة الإنجليزية</p>
+      <a href="social10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736833555680-286972621.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> التربية الإسلامية</p>
+      <a href="english10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736835196192-427104237.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> الكيمياء</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736835584691-244198520.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الفيزياء</p>
+      <a href="science10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736836183425-656805613.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الجيولوجيا</p>
+      <a href="science10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <!-- Card 6 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736837177417-815015702.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الرياضيات</p>
+      <a href="math10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+</div>`;  
+}}
+
+// دالة لما أضغط على بطاقة من داخل الفصول الفاصل الثانى علمى
+  function showSemesterA2(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+      <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736832770729-933814090.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="islamic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736833118414-225845419.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة الإنجليزية</p>
+      <a href="social10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1736833555680-286972621.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> التربية الإسلامية</p>
+      <a href="english10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737005574793-169545945.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> اللغة الفرنسية</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737006151333-506302812.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">علم النفس</p>
+      <a href="science10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737006557406-764946718.jpg" alt="" />
+      <p class="text-center text-black text-sm font-semibold">الجغرافيا</p>
+      <a href="science10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <!-- Card 6 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737007549455-484659914.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الإحصاء</p>
+      <a href="math10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737006922493-438564529.jpg" alt="" />
+      <p class="text-center text-black text-sm font-semibold"> التاريخ الاسلامي </p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+</div>`;  
+}}
+
+
+
+
+
+// دالة لما أضغط على بطاقة من داخل الفصول علمى
+  function showSemester6(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = `<section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      <!-- بطاقة 1 -->
+      <button onclick="showSemesterE3(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+      <!-- بطاقة 2 -->
+      <button onclick="showSemesterA3(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+    </div>
+  </div>
+</section>`;
+    } else if (num === 2) {
+      content.innerHTML = `
+      <section>
+  <div class="container 4xl:max-w-[101rem] xl:max-w-7xl max-w-full mx-auto !pt-0 4xl:py-28 2xl:py-18 py-12">
+    <div class="flex flex-col items-center [&>*]:flex-1">
+      <div class="font-cairo 4xl:pb-20 2xl:pb-14 pb-10">
+        <h2 class="main-heading_text font-bold font-cairo text-center">اختر الفصل الدراسي</h2>
+      </div>
+    </div>
+    <div class="flex justify-center flex-wrap 2xl:gap-9 md:gap-6 gap-4 2xl:max-w-[80%] xl:max-w-[77%] max-w-full mx-auto">
+      <!-- بطاقة 1 -->
+      <button onclick="showSemesterE4(1)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <span class="font-bold font-cairo text-center w-max text-white 2xl:text-lg md:text-base text-sm 
+          leading-tight rounded-full bg-orangeColor 2xl:px-6 px-3 2xl:py-2 py-1 
+          absolute 2xl:-top-6 md:-top-5 -top-4 left-1/2 -translate-x-1/2 z-20"></span>
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749931503-622925829.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الأول
+          </figcaption>
+        </figure>
+      </button>
+      <!-- بطاقة 2 -->
+      <button onclick="showSemesterA4(2)" 
+        class="bg-[#EFEFEF] relative 2xl:rounded-[3.8rem] rounded-[2rem] 
+        w-full lg:max-w-[calc(20%)] md:max-w-[calc(25%-18px)] sm:max-w-[calc(25%-12px)] 
+        max-w-[calc(50%-8px)] 4xl:p-8 p-5 md:px-5 px-2 flex items-center justify-center 
+        4xl:border-[5px] border-[3px] border-transparent aspect-square grayscale">
+        <figure class="text-center flex flex-col justify-center items-center">
+          <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733749921439-579068500.png" 
+               class="4xl:h-28 2xl:h-20 sm:h-16 h-16 object-contain mb-8">
+          <figcaption class="font-bold font-cairo text-center text-[#241F1F] 
+            2xl:text-2xl text-[13px] md:text-base leading-tight break-all inline-flex">
+            الفصل الثاني
+          </figcaption>
+        </figure>
+      </button>
+    </div>
+  </div>
+</section>`;  
+}}
+
+// دالة لما أضغط على بطاقة من داخل الفصول الفاصل الثانى علمى
+  function showSemesterE3(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = `
+      <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733815100280-58085429.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> الأحياء</p>
+      <a href="islamic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733822126697-989164524.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="social10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733822766111-640159861.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> اللغة الإنجليزية </p>
+      <a href="english10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733823687183-681402383.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> التربية الإسلامية</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+`;  
+}}
+
+// دالة لما أضغط على بطاقة من داخل الفصول الفاصل الثانى علمى
+  function showSemesterA3(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+      <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737008887733-366135699.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="islamic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737009429900-708270385.jpeg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة الإنجليزية</p>
+      <a href="social10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737009763146-589248650.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> التربية الإسلامية</p>
+      <a href="english10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737010029747-278786933.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  الدستور</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737070103910-884172508.jpg" alt="صورة غلاف العلوم" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الرياضيات </p>
+      <a href="science10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737070575980-614890020.jpg" alt="" />
+      <p class="text-center text-black text-sm font-semibold">الأحياء</p>
+      <a href="science10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <!-- Card 6 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737070739013-642751158.jpg" alt="صورة غلاف الرياضيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">الكيمياء</p>
+      <a href="math10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737821927830-397694247.jpg" alt="" />
+      <p class="text-center text-black text-sm font-semibold"> الفيزياء  </p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+</div>`;  
+}}
+
+
+// دالة لما أضغط على بطاقة من داخل الفصول الفاصل الثانى علمى
+  function showSemesterE4(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = `
+      <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733822126697-989164524.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="social10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733822766111-640159861.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> اللغة الإنجليزية </p>
+      <a href="english10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+<!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737010675910-768239022.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  الجغرافيا</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733823687183-681402383.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> التربية الإسلامية</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737010982854-323727970.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  الفلسفه</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737011164992-160409281.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  تاريخ العالم</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>
+`;  
+}}
+
+// دالة لما أضغط على بطاقة من داخل الفصول الفاصل الثانى علمى
+  function showSemesterA4(num) {
+    const content = document.getElementById('content');
+    if (num === 1) {
+      content.innerHTML = "<div class='text-center text-xl font-bold text-blue-600'> محتوى الفصل الأول</div>";
+    } else if (num === 2) {
+      content.innerHTML = `
+       <section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+ اختر الماده الدراسية
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+     يمكنك اختيار الماده الدراسيه من بين المواد التالية
+    </p>
+  </div>
+</section>
+<br>
+<br>
+<br>
+<div class="max-w-5xl mx-auto space-y-6">
+  <!-- Row 1 with 4 cards -->
+  <div class="flex flex-wrap justify-center gap-x-6 gap-y-6">
+    <!-- Card 1 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737010378802-835477129.jpg" alt="صورة غلاف التربية الإسلامية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> اللغة الفرنسية</p>
+      <a href="islamic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733822126697-989164524.jpg" alt="صورة غلاف الاجتماعيات" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">اللغة العربية</p>
+      <a href="social10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733822766111-640159861.jpg" alt="صورة غلاف اللغة الإنجليزية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> اللغة الإنجليزية </p>
+      <a href="english10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737010029747-278786933.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  الدستور</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+<!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737010675910-768239022.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  الجغرافيا</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+    <!-- Card 5 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1733823687183-681402383.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold"> التربية الإسلامية</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737010982854-323727970.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  الفلسفه</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  <!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737011164992-160409281.jpeg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  تاريخ العالم</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+<!-- Card 4 -->
+    <div class="bg-gray-100 rounded-3xl w-36 h-60 flex flex-col justify-between items-center p-3 relative">
+      <div class="absolute top-2 left-2 text-white bg-blue-600 rounded-full w-6 h-6 flex items-center justify-center text-xs">
+        <i class="fas fa-info"></i>
+      </div>
+      <img src="https://prod-seen-jeem.s3.eu-north-1.amazonaws.com/1737579339802-14563466.jpg" alt="صورة غلاف اللغة العربية" class="rounded-t-3xl w-full h-28 object-cover" />
+      <p class="text-center text-black text-sm font-semibold">  الاحصاء</p>
+      <a href="arabic10.html" class="bg-orange-600 text-white text-xs font-bold rounded-full w-20 py-1 text-center block">اختر</a>
+    </div>
+  </div>`;  
+}}
+
+</script>
+<!--footer-->
+ <footer class="bg-gray-500 mt-20"> 
+  <div class="container mx-auto py-3 sm:py-5">
+    <div class="flex items-center justify-between flex-wrap">
+      
+      <div class="flex gap-2 items-center">
+        <a href="https://apps.apple.com/in/app/seen-jeem/id6479301314" target="_blank" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/apple-white.svg" alt="App Store" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.eww.seenjeem" target="_blank" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/android-white.svg" alt="Play Store" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+      </div>
+      <div class="flex gap-4 sm:gap-5 items-center horizontal-align_center">
+        <a href="https://www.tiktok.com/@seenjeemkw" target="_blank" rel="noopener" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/tiktok-red.svg" alt="TikTok link" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+        <a href="https://www.instagram.com/seenjeemkw/" target="_blank" rel="noopener" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/instagram-icon.svg" alt="Instagram link" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+      </div>
+    </div>
+    <div class="flex items-center md:flex-row flex-col justify-between max-sm:text-center max-sm:mt-5 mt-2 text-white text-sm sm:text-base">
+      <div>
+        <span>Developed by</span>
+        <a href="https://www.excellentwebworld.com/" target="_blank" class="px-1 underline">
+          Excellent WebWorld
+        </a>
+      </div>
+      <div>
+        © Copyright 2025 Seen Jeem All Rights Reserved
+      </div>
+    </div>
+
+  </div>
+</footer>
+</body>
+</html>
+

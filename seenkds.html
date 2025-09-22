@@ -1,0 +1,1410 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>See Jim</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+  <div id="root" class="min-h-screen flex flex-col">
+    <div class="Toastify"></div>
+<header class="w-full">
+  <div class="bg-[#EFEFEF] py-2.5 sm:py-4 relative">
+    <div class="px-4 sm:px-5 4xl:px-10">
+      <div class="flex justify-between items-center md:text-lg xl:text-xl 2xl:text-2xl 4xl:text-3xl w-full">
+        <div class="flex items-center gap-4 2xl:gap-16 4xl:gap-20">
+          <a class="w-8 sm:w-14 2xl:w-20 4xl:w-24 h-14 2xl:h-20 4xl:h-24 grid place-content-center" href="index.html">
+            <img src="images/orangelogo-Dj91yT6V.svg" alt="sim jeem Logo">
+          </a>
+          <button id="menu-btn" type="button" class="block md:hidden">
+            <img src="images/mnue.svg" class="min-w-6 sm:min-w-8" alt="Menu Icon">
+          </button>
+         <nav class="hidden md:block">
+  <ul class="flex font-bold items-center gap-3 lg:gap-5">
+    <li>
+      <a href="play.html" class="relative group">
+        <span class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+          العب
+        </span>
+      </a>
+    </li>
+    <li class="hidden">
+      <a href="/" class="relative group">
+        <span class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+          Our Story
+        </span>
+      </a>
+    </li>
+    <li>
+      <a href="conect.html" class="relative group">
+        <span class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+          تواصل معنا
+        </span>
+      </a>
+    </li>
+  </ul>
+</nav>
+
+        </div>
+        <div class="flex items-center">
+          <a class="whitespace-nowrap font-bold text-gray-700 hover:text-orange-600 transition" href="login.html">دخول</a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div id="nav-menu" class="hidden flex-col space-y-3 bg-white shadow-lg p-4 absolute top-full right-0 w-48">
+    <a class="block nav-link" href="/start-game">Play</a>
+    <a class="block nav-link" href="/contact-us">Contact Us</a>
+    <a class="block nav-link font-bold text-gray-700 hover:text-orange-600 transition" href="/login">دخول</a>
+  </div>
+</header>
+
+<!--  سيكشن البانر -->
+<section>
+  <div class="relative h-[700px] w-full bg-cover bg-center bg-no-repeat 
+              [clip-path:ellipse(130%_100%_at_50%_0%)]"
+       style="background-image: url('images/kids-banner.png');">
+    <div class="absolute inset-0 flex flex-col items-center justify-start px-4 text-center pt-24">
+      <img 
+        src="images/kidseen.png" 
+        alt="Middle Image" 
+        class="h-52 w-auto sm:h-60 md:h-72 lg:h-80">
+      <p class="mt-6 text-lg sm:text-xl md:text-2xl lg:text-3xl font-cairo font-normal text-white leading-relaxed max-w-3xl">
+        واجهة خاصة بالأطفال .. نختبر معلوماتهم على حسب أعمارهم
+      </p>
+      <div class="flex flex-col items-center mt-24">
+        <div class="flex justify-center gap-6">
+          <button class="bg-white w-24 h-24 sm:w-28 sm:h-28 rounded-full flex justify-center items-center shadow-lg">
+           <a href="play.html"><img src="images/fiftyone.svg" alt="btn icon" class="w-14 h-14 sm:w-16 sm:h-16"></a> 
+          </button>
+          <button class="bg-[#FF760D] w-24 h-24 sm:w-28 sm:h-28 rounded-full shadow-lg flex justify-center items-center">
+            <a href="login.html"><span class="text-white font-bold text-lg sm:text-xl">العابي</span></a>
+          </button>
+          <button class="bg-blue-600 w-24 h-24 sm:w-28 sm:h-28 rounded-full flex justify-center items-center shadow-lg">
+           <a href="seenstudent.html"><img src="images/student_button-D-QCaLBw.png" alt="btn icon" class="w-14 h-14 sm:w-16 sm:h-16"></a> 
+          </button>
+        </div>
+        <a href="#games-section" 
+           title="Go to game section"
+           class="w-14 sm:w-20 h-14 sm:h-20 cursor-pointer bg-white rounded-full mt-10 sm:mt-14 
+                  grid place-content-center shadow-[0px_3px_6px_#00000029] animate-bounce">
+          <img src="images/arrow-down.svg"
+               alt="Go to Down section"
+               class="w-5 sm:w-8">
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--  سيكشن اختيار التصنيفات -->
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">
+
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+  اختيار الفئات
+</h2>
+    <p class="text-base sm:text-lg md:text-xl font-cairo text-center max-w-[min(768px,100%)] xl:max-w-4xl mx-auto text-gray-700 leading-relaxed">
+      اختر 3 تصنيفات لفريقك، و3 تصنيفات للفريق المنافس، ليكون المجموع 6 تصنيفات تحتوي على 36 سؤالاً مختلفاً.
+      اختر بحذر لضمان أفضل فرصة للفوز.
+    </p>
+
+  </div>
+</section>
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mx-auto mt-10 lg:mt-20 px-4">   
+<h2 class="text-3xl 5xl:text-7xl mb-2 font-bold font-cairo text-center">
+  الفئات الدائمة
+</h2>
+  </div>
+</section>
+
+
+
+
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mt-10 lg:mt-20">
+    <div class="mx-auto w-fit bg-sky-300 font-bold text-2xl sm:text-3xl xl:text-4xl text-blue-700 
+                py-3 xl:py-5 px-5 sm:px-10 rounded-full text-center flex items-center gap-4 sm:gap-8 
+                mt-16 xl:mt-20 max-w-xl translate-x-[-40px]">
+
+      <span>Years</span>
+      <span class="inline text-3xl sm:text-4xl xl:text-5xl text-[#FF740F]">8 - 6</span>
+      <span>سنوات</span>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<section id="categories-section" class="scroll-m-5">
+  <div class="max-w-[1400px] mx-auto mt-10 lg:mt-20 px-4 sm:px-10 lg:px-20">
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-6 justify-items-center">
+
+   <!-- ✅1 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/trfeh.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+          ترفيه
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+      يحتوى على أسئله تتعلق بالترفيه وبعض ألغاز الذكاء
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+   <!-- 2 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/alom.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+          علوم
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     تحتوى على أسئله تتعلق من ماده العلوم للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+            
+
+
+
+
+             
+
+<!-- 3 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/loghaty.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+          لغتي
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     تحتوى على أسئله تتعلق من ماده اللغه العربيه للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- 4 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/koran.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         القرآن الكريم
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+        تحتوى على أسئله تتعلق من ماده القرآن الكريم للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+      
+
+
+
+
+
+     <!-- 5 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/darb.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         ضرب وقسمة
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group">
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+      تحتوى على أسئله ضرب وقسمة للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+    <!-- ✅6 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/tarhb.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         طرح وجمع
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+    تحتوى على أسئله طرح وجمع للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+<!-- 7 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/math.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+          الرياضيات
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+       تحتوى على أسئله تتعلق من ماده الرياضيات للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+      
+
+
+
+
+
+
+
+
+<!-- 8 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/eslame.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         إسلامي
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     تحتوى على أسئله تتعلق من ماده التربيه الإسلاميه للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+  
+
+<!--  9 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/abcd.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         ABCD
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+       تحتوى على أسئله تتعلق من ماده اللغه الإنجليزيه للصف الأول والثانى والثالث
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mt-10 lg:mt-20">
+    <div class="mx-auto w-fit bg-sky-300 font-bold text-2xl sm:text-3xl xl:text-4xl text-blue-700 
+                py-3 xl:py-5 px-5 sm:px-10 rounded-full text-center flex items-center gap-4 sm:gap-8 
+                mt-16 xl:mt-20 max-w-xl translate-x-[-40px]">
+  <span>Years</span>
+      <span class="inline text-3xl sm:text-4xl xl:text-5xl text-[#FF740F]">9 - 10</span>
+      <span>سنوات</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section id="categories-section" class="scroll-m-5">
+  <div class="max-w-[1400px] mx-auto mt-10 lg:mt-20 px-4 sm:px-10 lg:px-20">
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-6 justify-items-center">
+
+   <!-- 1 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/english.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         English
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+       تحتوى على أسئله  من ماده اللغه الإنجليزيه للصف الرابع والخامس 
+         <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+   <!--2 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/hesab.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         جمع وطرح
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+      تحتوى على أسئله جمع وطرح للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+            
+
+<!-- 3 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/kaba.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+      دين
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     تحتوى على أسئله  من ماده التربيه الإسلاميه للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- 4 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/siens.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+          علـوم
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+       تحتوى على أسئله  من ماده العلوم للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+     <!--5 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/gmagh.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+          حساب
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group">
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     
+       تحتوى على أسئله  من ماده الرياضيات للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+    <!--6 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/dvisin.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         قسمة وضرب
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+      تحتوى على أسئله  قسمه وضرب للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- 7 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/kora.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         اجتماعيات
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+        تحتوى على أسئله  من ماده  الاجتماعيات للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- 8 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/bazel.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         ألغاز
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     تحتوى على اسئله تتعلق  بألغاز الذكاء
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- 9 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/helal.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+          القران الكريم
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+      تحتوى على أسئله  من ماده  القرآن الكريم للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+<!--  10 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/arbic.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         عربي
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     تحتوى على أسئله  من ماده  اللغه العربيه للصف الرابع والخامس 
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<section id="game-section" class="max-md:scroll-m-24 scroll-m-5">
+  <div class="container mt-10 lg:mt-20">
+    <div class="mx-auto w-fit bg-sky-300 font-bold text-2xl sm:text-3xl xl:text-4xl text-blue-700 
+                py-3 xl:py-5 px-5 sm:px-10 rounded-full text-center flex items-center gap-4 sm:gap-8 
+                mt-16 xl:mt-20 max-w-xl translate-x-[-40px]">
+  <span>Years</span>
+      <span class="inline text-3xl sm:text-4xl xl:text-5xl text-[#FF740F]">6 - 10</span>
+      <span>سنوات</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<section id="categories-section" class="scroll-m-5">
+  <div class="max-w-[1400px] mx-auto mt-10 lg:mt-20 px-4 sm:px-10 lg:px-20">
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-6 justify-items-center">
+
+   <!-- 1 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/kowet.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+        الكويت
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+    تحتوى على اسئله و صور تتعلق بالكويت
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+   <!--2 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/anmails.jpeg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+        عالم الحيوان
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     يحتوى على اسئله تتعلق بصور الحيوانات
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+            
+
+<!-- 3 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/garden.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         الحديقة
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     يحتوى على اسئله تتعلق بالخضراوات والفواكه
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- 4 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/boygirl.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+        أعلام
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+      تحتوى على اسئله تتعلق بأعلام الدول
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+     <!--5 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/boyplay.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         منو اللاعب
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group">
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+    يحتوى على اسئله و صور تتعلق بالاعبين
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+    <!--6 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/youtuob.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+        YouTube
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     يحتوى على اسئله تتعلق فى برامج اليوتيوت
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- 7 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/pens.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+         الألوان
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+     يحتوى على اسئله تتعلق بألوان الأشياء والأشكال
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- 8 بطاقة تصنيف -->
+<div class="relative">
+  <input 
+    type="checkbox" 
+    name="quiz-category" 
+    id="entertainment"
+    class="sr-only 
+           [&:checked+label]:ring 
+           [&:checked+label]:ring-[#3193e9] 
+           [&:checked+label]:scale-105">
+  <label for="entertainment" 
+         class="block rounded-xl 2xl:rounded-3xl overflow-hidden cursor-pointer duration-200 h-full aspect-[1/1.26] relative shadow-md hover:scale-105 transition">
+    <figure class="h-full relative">
+      <img 
+        src="images/senkdsss.jpg" 
+        alt="quiz card information image" 
+        class="w-full h-full object-cover">
+
+      <div class="absolute top-3/4 left-0 right-0 bottom-0 bg-yellow-400 border-t-2 border-t-black flex justify-center items-center">
+        <figcaption class="text-white font-bold text-center text-lg sm:text-xl">
+       شعارات كويتية
+        </figcaption>
+      </div>
+    </figure>
+  </label>
+  <div class="absolute -top-2 -left-2 group"> 
+    <button type="button" class="w-8 sm:w-10">
+      <img src="images/iii.svg" alt="More information">
+    </button>
+    <div class="absolute left-0 top-full mt-1 hidden w-64 px-3 py-2 text-xs md:text-sm text-white bg-gray-900 rounded-lg shadow-lg whitespace-normal break-words group-hover:block z-50">
+      يحتوى على اسئله تتعلق بالشعارات بجميع المجالات الكويتيه
+      <div class="absolute left-3 top-0 -translate-y-1/2 w-0 h-0 border-l-5 border-r-5 border-b-5 border-l-transparent border-r-transparent border-b-gray-900"></div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+</section>
+<section class="mt-20 4xl:mt-40 mb-10 xl:mb-32">
+  <div class="container mx-auto px-4">
+    <!-- Heading -->
+    <h2 class="font-bold font-cairo text-center text-2xl xl:text-4xl">حدد معلومات الفرق</h2>
+
+    <!-- Form -->
+    <form class="mt-10 md:mt-16 max-w-4xl mx-auto flex flex-col gap-10">
+
+      <!-- Game Name -->
+      <div class="flex flex-col items-center gap-2">
+        <input type="text" id="gameName" placeholder="اسم اللعبة"
+               class="border border-[#707070] px-3 lg:px-5 py-2 sm:py-3 rounded-full w-full text-[#241F1F] text-lg xl:text-2xl placeholder:text-inherit focus:outline-none focus:ring-2 focus:ring-black focus:border-transparent">
+        <span class="text-[#ff3636] text-[16px]">الرجاء إدخال اسم اللعبة</span>
+      </div>
+
+      <!-- Teams Container -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-10">
+
+  <div class="flex flex-col items-center gap-5">
+    <h3 class="text-xl xl:text-3xl 4xl:text-5xl font-semibold font-cairo text-center">الفريق الأول</h3>
+    <div class="flex flex-col w-full max-w-xs mt-4">
+      <input type="text" id="teamOneName" placeholder="اسم الفريق"
+             class="border border-[#707070] px-3 lg:px-5 py-2 sm:py-3 md:py-3 rounded-full w-full text-[#241F1F] text-lg 4xl:text-2xl placeholder:text-inherit focus:outline-none focus:ring-2 focus:ring-black focus:border-transparent">
+      <span class="text-[#ff3636] text-[16px]"></span>
+    </div>
+    <div class="flex flex-col items-center w-full max-w-xs">
+      <div class="flex w-full items-center rounded-full border border-[#707070] overflow-hidden">
+    <button type="button" 
+            class="bg-black text-white w-16 aspect-square text-lg 4xl:text-3xl grid place-content-center rounded-full  mr-2 my-2"
+            onclick="document.getElementById('teamOnePlayers').value = Math.max(0, parseInt(document.getElementById('teamOnePlayers').value) - 1)">
+      <img src="images/bls.svg" alt="remove team number" class="group-active:scale-125 duration-100">
+    </button>  
+        <input type="text" id="teamOnePlayers" placeholder="عدد اللاعبين" value="1"
+               class="w-full text-center text-lg 4xl:text-2xl focus:outline-none border-0 placeholder:text-inherit" readonly>
+
+        <button type="button" class="bg-black text-white w-16 aspect-square text-lg 4xl:text-3xl grid place-content-center rounded-full ml-2"
+                onclick="document.getElementById('teamOnePlayers').value = parseInt(document.getElementById('teamOnePlayers').value) + 1">
+          <img src="images/muns.svg" alt="add team number" class="group-active:scale-125 duration-100">
+        </button>
+
+      </div>
+      <span class="text-[#ff3636] text-[16px]"></span>
+    </div>
+  </div>
+  <div class="flex flex-col items-center gap-5">
+    <h3 class="text-xl xl:text-3xl 4xl:text-5xl font-semibold font-cairo text-center">الفريق الثاني</h3>
+    <div class="flex flex-col w-full max-w-xs mt-4">
+      <input type="text" id="teamTwoName" placeholder="اسم الفريق"
+             class="border border-[#707070] px-3 lg:px-5 py-2 sm:py-3 md:py-3 rounded-full w-full text-[#241F1F] text-lg 4xl:text-2xl placeholder:text-inherit focus:outline-none focus:ring-2 focus:ring-black focus:border-transparent">
+      <span class="text-[#ff3636] text-[16px]"></span>
+    </div>
+    <div class="flex flex-col items-center w-full max-w-xs">
+      <div class="flex w-full items-center rounded-full border border-[#707070] overflow-hidden">
+    <button type="button" 
+            class="bg-black text-white w-16 aspect-square text-lg 4xl:text-3xl grid place-content-center rounded-full  mr-2 my-2"
+            onclick="
+              const input = this.parentElement.querySelector('input');
+              input.value = Math.max(0, parseInt(input.value) - 1);
+            ">
+      <img src="images/bls.svg" alt="remove team number" class="group-active:scale-125 duration-100">
+    </button>
+        <input type="text" id="teamTwoPlayers" placeholder="عدد اللاعبين" value="1"
+               class="w-full text-center text-lg 4xl:text-2xl focus:outline-none border-0 placeholder:text-inherit" readonly>
+
+        <button type="button" class="bg-black text-white w-16 aspect-square text-lg 4xl:text-3xl grid place-content-center rounded-full ml-2"
+                onclick="document.getElementById('teamTwoPlayers').value = parseInt(document.getElementById('teamTwoPlayers').value) + 1">
+          <img src="images/muns.svg" alt="add team number" class="group-active:scale-125 duration-100">
+        </button>
+      </div>
+      <span class="text-[#ff3636] text-[16px]"></span>
+    </div>
+  </div>
+</div> 
+ <!-- زر  أسفل الفورم وفي المنتصف -->
+      <div class="text-center mt-10 2xl:mt-20 4xl:mt-44">
+        <button type="submit" 
+                class="text-2xl xl:text-3xl 4xl:text-5xl font-arabic-semibold px-8 xl:px-16 4xl:px-28 py-3.5 xl:py-5 4xl:py-10 text-white rounded-full bg-yellow-400">
+         ابدأ اللعب
+        </button>
+      </div>
+    </form>
+  </div>
+    </div>
+  </div>
+</div>
+</section>
+
+ <footer class="bg-gray-500 mt-20"> 
+  <div class="container mx-auto py-3 sm:py-5">
+    <div class="flex items-center justify-between flex-wrap">
+      
+      <div class="flex gap-2 items-center">
+        <a href="https://apps.apple.com/in/app/seen-jeem/id6479301314" target="_blank" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/apple-white.svg" alt="App Store" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+        <a href="https://play.google.com/store/apps/details?id=com.eww.seenjeem" target="_blank" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/android-white.svg" alt="Play Store" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+      </div>
+      <div class="flex gap-4 sm:gap-5 items-center horizontal-align_center">
+        <a href="https://www.tiktok.com/@seenjeemkw" target="_blank" rel="noopener" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/tiktok-red.svg" alt="TikTok link" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+        <a href="https://www.instagram.com/seenjeemkw/" target="_blank" rel="noopener" class="max-4xl:w-[50px] active:scale-110 duration-100">
+          <img src="images/instagram-icon.svg" alt="Instagram link" class="w-12 h-12 sm:w-16 sm:h-16">
+        </a>
+      </div>
+    </div>
+    <div class="flex items-center md:flex-row flex-col justify-between max-sm:text-center max-sm:mt-5 mt-2 text-white text-sm sm:text-base">
+      <div>
+        <span>Developed by</span>
+        <a href="https://www.excellentwebworld.com/" target="_blank" class="px-1 underline">
+          Excellent WebWorld
+        </a>
+      </div>
+      <div>
+        © Copyright 2025 Seen Jeem All Rights Reserved
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+  const menuBtn = document.getElementById("menu-btn");
+  const navMenu = document.getElementById("nav-menu");
+
+  if (menuBtn && navMenu) {
+    menuBtn.addEventListener("click", () => {
+      navMenu.classList.toggle("hidden");
+    });
+  }
+});
+</script>
+</body>
+</html>
+
+       
+
+

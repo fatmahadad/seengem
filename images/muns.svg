@@ -1,0 +1,54 @@
+<svg 
+    id="vuesax_linear_add-circle" 
+    data-name="vuesax/linear/add-circle" 
+    xmlns="http://www.w3.org/2000/svg" 
+    width="20.639" 
+    height="20.639" 
+    viewBox="0 0 20.639 20.639"
+>
+    <g id="add-circle" transform="translate(0 0)">
+        <!-- الدائرة الخارجية -->
+        <path 
+            id="Vector" 
+            d="M8.6,17.2A8.6,8.6,0,1,0,0,8.6,8.625,8.625,0,0,0,8.6,17.2Z" 
+            transform="translate(1.72 1.72)" 
+            fill="none" 
+            stroke="#fff" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" 
+            stroke-width="1.5"
+        />
+        <!-- الخط الأفقي -->
+        <path 
+            id="Vector-2" 
+            data-name="Vector" 
+            d="M0,0H6.88" 
+            transform="translate(6.88 10.32)" 
+            fill="none" 
+            stroke="#fff" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" 
+            stroke-width="1.5"
+        />
+        <!-- الخط الرأسي -->
+        <path 
+            id="Vector-3" 
+            data-name="Vector" 
+            d="M0,6.88V0" 
+            transform="translate(10.32 6.88)" 
+            fill="none" 
+            stroke="#fff" 
+            stroke-linecap="round" 
+            stroke-linejoin="round" 
+            stroke-width="1.5"
+        />
+        <!-- مستطيل شفاف لتوسيع منطقة التفاعل -->
+        <path 
+            id="Vector-4" 
+            data-name="Vector" 
+            d="M0,0H20.639V20.639H0Z" 
+            fill="none" 
+            opacity="0"
+        />
+    </g>
+</svg>

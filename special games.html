@@ -1,0 +1,925 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <title>Seen Jeem Login</title>
+  <style>
+    body { font-family: 'Cairo', sans-serif; }
+    .logo-img { height: 50px; }
+  </style>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+ </head>
+ <body class="bg-white min-h-screen flex flex-col justify-between">
+<header class="bg-[#f7f7f7] flex justify-between items-center px-6 py-4">
+  <div class="flex items-center gap-6">
+<a href="index.html">
+  <img src="https://seenjeemkw.com/assets/orangelogo-Dj91yT6V.svg" alt="شعار سين" class="logo-img">
+</a>
+   <nav class="flex space-x-10 space-x-reverse text-black font-semibold">
+  <a class="text-2xl px-4 py-2 hover:no-underline hover:bg-[#8B0000] hover:text-white hover:rounded-full transition-all" href="play.html">العب</a>
+  <a class="text-2xl px-4 py-2 hover:no-underline hover:bg-[#8B0000] hover:text-white hover:rounded-full transition-all" href="conect.html">تواصل معنا</a>
+</nav>
+  </div>
+<a href="login.html" class="text-2xl text-black cursor-pointer  font-medium transition-colors">
+  دخول
+</a>
+</header>
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-r from-[#0079b6] to-[#00b1c3] flex justify-center items-center h-[260px] md:h-[320px] overflow-hidden">
+    <!-- Curved bottom shape -->
+    <svg class="absolute bottom-0 left-0 right-0 w-full"
+         style="height: 80px;"
+         viewBox="0 0 1440 120"
+         xmlns="http://www.w3.org/2000/svg"
+         preserveAspectRatio="none">
+      <path d="M0 0C480 120 960 120 1440 0V120H0V0Z" fill="white"/>
+    </svg>
+    <!-- Image -->
+    <div class="relative z-10 text-center">
+      <img src="images/plays.webp" alt="ألعاب خاصة" class="mx-auto w-[220px] md:w-[300px] max-w-full">
+    </div>
+  </section>
+
+  <!-- محتوى -->
+  <div class="text-center max-w-6xl mx-auto px-4">
+    <p class="text-black text-lg leading-tight mb-2">
+      مكتبة ألعاب لكل لعبة فيها مجال مختلف
+    </p>
+    <p class="text-black text-lg leading-tight mb-8">
+      تقسم الأسئلة في هذه الألعاب على ٣ مستويات مختلفة
+    </p>
+
+    <!-- فورم البحث -->
+    <form class="flex items-center max-w-md mx-auto shadow-md rounded-full overflow-hidden border border-gray-300 mb-8">
+      <input
+        type="text"
+        placeholder="ابحث بالأسم"
+        class="w-full py-3 px-6 text-right text-lg focus:outline-none"
+      />
+      <button
+        type="submit"
+        class="bg-[#FF7043] w-12 h-12 flex items-center justify-center rounded-full m-1"
+        aria-label="ابحث بالأسم"
+      >
+        <i class="fas fa-search text-white text-lg"></i>
+      </button>
+    </form>
+
+    <!-- أزرار الفئات -->
+    <div class="flex flex-wrap justify-center gap-3">
+      <!-- ألعابي -->
+      <button class="flex flex-row-reverse items-center gap-2 bg-[#a70000] text-white rounded-full px-6 py-2 font-extrabold text-lg">
+        <i class="fas fa-star text-white text-lg"></i>
+        <span>ألعابي</span>
+      </button>
+      <!-- كل الألعاب -->
+      <button class="flex flex-row-reverse items-center gap-2 bg-[#fb7f44] text-white rounded-full px-6 py-2 font-extrabold text-lg">
+        <span>كل الألعاب</span>
+      </button>
+      <!-- القرآن الكريم -->
+      <button class="flex flex-row-reverse items-center gap-2 bg-[#fb7f44] text-white rounded-full px-6 py-2 font-extrabold text-lg">
+        <img src="images/القرآن الكريم.png" class="w-6 h-6 rounded-full"/>
+        <span>القرآن الكريم</span>
+      </button>
+      <!-- كرة القدم -->
+      <button class="flex flex-row-reverse items-center gap-2 bg-[#fb7f44] text-white rounded-full px-6 py-2 font-extrabold text-lg">
+        <img src="images/كرة القدم.png" class="w-6 h-6 rounded-full"/>
+        <span>كرة القدم</span>
+      </button>
+      <!-- منوعات -->
+      <button class="flex flex-row-reverse items-center gap-2 bg-[#fb7f44] text-white rounded-full px-6 py-2 font-extrabold text-lg">
+        <img src="images/منوعات.png" class="w-6 h-6 rounded-full"/>
+        <span>منوعات</span>
+      </button>
+    </div>
+    <!-- زر إسلامي تحت القرآن الكريم -->
+    <div class="mt-4 flex justify-center">
+      <button class="flex flex-row-reverse items-center gap-2 bg-[#fb7f44] text-white rounded-full px-6 py-2 font-extrabold text-lg">
+        <img src="images/اسلامى.jpg" class="w-6 h-6 rounded-full"/>
+        <span>إسلامي</span>
+      </button>
+    </div>
+    <!--كارت 1-->
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 1</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 2 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/رمضانيات.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">رمضانيات</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 3 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 2</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 4 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 3</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 5 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 4</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 6 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 5</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 7 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 6</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 8 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 7</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 9 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 8</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 10 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/Chevrolet.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">Chevrolet</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 11 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 9</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 12 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 10</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 13 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 11</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 14 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 12</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 15 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 13</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 16 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 14</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 17 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 15</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 18 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 16</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 19 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 17</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 20 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 18</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 21 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 19</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 22 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 20</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 23 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 21</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 24 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 22</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 25 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 23</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 26 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 24</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 27 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 25</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 28 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 26</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 29 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 27</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 30 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 28</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 31 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 29</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 32 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/qruin.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القرآن | الجزء 30</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 33 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/Barcelona.jpg" alt="" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">Barcelona</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 34 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/Real Madrid.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">Real Madrid</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 35 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/Liverpool.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">Liverpool</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 36 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/Manchester United.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">Manchester United</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 37 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/أدعية وأذكار.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">أدعية وأذكار</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 38 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/Inter Milan.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">Inter Milan</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 39 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/AC Milan.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">AC Milan</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 40 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/Juventus.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">Juventus</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 41 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/بنك بوبيان.jpeg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">بنك بوبيان</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 42 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/القادسية.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">القادسية</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- كرت 43 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/الكويت.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">الكويت</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- 4كرت 4 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/العربي.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">العربي</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="flex flex-wrap justify-center gap-6 max-w-6xl mx-auto mt-8">
+  <!-- كرت 45 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/الحج.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">الحج</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+  <!-- كرت 46 -->
+  <div class="w-[260px] rounded-lg shadow-md overflow-hidden relative bg-white">
+    <img src="images/الخيران.jpg" alt="رمضانيات" class="w-full h-48 object-cover">
+    <div class="absolute top-2 left-2 bg-blue-500 rounded-full w-7 h-7 flex items-center justify-center text-white text-sm font-bold">i</div>
+    <div class="absolute top-2 right-2 flex items-center bg-[#f15a29] rounded-full px-2 py-1 gap-1 text-white text-sm font-bold">
+      <img src="images/star.svg" class="w-3 h-3">Free
+    </div>
+    <div class="bg-[#f97316] text-white text-center text-lg font-bold py-2">الخيران</div>
+    <div class="flex justify-between p-2 gap-2">
+      <button class="bg-green-600 text-white rounded-full px-4 py-1 text-sm font-bold">العب</button>
+      <button class="bg-[#f97316] text-white rounded-full px-4 py-1 text-sm font-bold flex items-center gap-1">
+        18 سؤال
+        <i class="fas fa-question-circle text-white"></i>
+      </button>
+    </div>
+  </div>
+</div>
+</div>
+<!--footer-->
+<div class="footer">
+  <div class="right-section">
+    <div class="app-icons">
+        <img src="images/apple.svg" alt="Apple" />
+         <img src="images/androdd.svg" alt="Apple" /> 
+    </div>
+    <div class="developed">
+      Developed by <a href="#">Excellent WebWorld</a>
+    </div>
+  </div>
+  <div class="left-section">
+    <div class="social-icons">
+   
+      <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+         <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+    </div>
+    <div class="copyrighttt">
+      © Copyright 2025 Seen Jeem - All Rights Reserved
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,401 @@
+/* ===== Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Almarai&display=swap'); 
+body {
+  font-family: 'Almarai', sans-serif; /* اختيار خط عربي مريح */
+  margin: 0;                          /* إزالة أي هوامش افتراضية */
+  background: #fff;                   /* خلفية الصفحة بيضاء */
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;                       /* ترتيب عناصر الهيدر أفقياً */
+  justify-content: space-between;      /* التباعد بين الشعار والروابط */
+  align-items: center;                 /* محاذاة العناصر عمودياً */
+  background: #f0f0f0;                 /* لون خلفية الهيدر */
+  padding: 15px 25px;                  /* حشوة داخلية للهيدر */
+  position: sticky;                    /* يبقى ثابت عند التمرير */
+  top: 0;                              /* مثبت من الأعلى */
+  z-index: 1000;                       /* أعلى من باقي العناصر */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* ظل خفيف للهيدر */
+  margin-bottom: 0;                     /* إزالة أي فراغ أسفل الهيدر */
+  padding-bottom: 0;
+}
+.logo-img {
+  width: 50px; /* حجم الشعار */
+  height: auto;
+}
+
+/* ===== Nav Links ===== */
+.nav-links {
+  display: flex;                        /* ترتيب الروابط أفقياً */
+  gap: 25px;                             /* المسافة بين كل رابط */
+  list-style: none;                      /* إزالة نقاط القائمة */
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  text-decoration: none;                 /* إزالة خط تحت الرابط */
+  color: #b01010;                           /* لون النص أسود */
+  font-weight: 700;                      /* سمك الخط */
+  padding: 8px 15px;                     /* مساحة حول النص */
+  border-radius: 12px;  /* حواف مستديرة */
+  display: inline-block;
+  transition: all 0.2s ease-in-out;      /* تأثير سلس عند التحويم */
+}
+
+.nav-links li a:hover {
+  text-decoration: none;
+  background-color: #8B0000;             /* أحمر غامق عند المرور */
+  color: #fff;                            /* النص أبيض */
+  border-radius: 10px;                    /* تكبير الحواف عند التحويم */
+}
+
+.login-link {
+  margin-left: auto;                      /* تجعل "دخول" على الشمال */
+  cursor: pointer;                        /* المؤشر يتحول ليد فقط على هذا الرابط */
+  font-weight: 700;
+}
+/* نضمن عدم وجود أي مسافة بين الهيدر والهيرو */
+header, .hero-wrapper {
+  margin: 0;      /* إزالة أي هامش خارجي */
+  padding: 0;     /* إزالة أي padding داخلي إضافي */
+}
+
+/* ===== Hero Section ===== */
+.hero-wrapper {
+  background: linear-gradient(135deg, #ff4d3a, #ffa14c); /* اللون البرتقالي والأحمر */
+  text-align: center;                  /* توسيط النصوص داخله */
+  padding: 155px 60px 150px;               /* لا يوجد padding-top لإلغاء الفراغ مع الهيدر */
+  clip-path: ellipse(150% 100% at 50% 0%); /* شكل منحني أعلى الهيرو */
+  position: relative;
+  z-index: 1;
+}
+/* ===== Logo Image ===== */
+.logo-main img.logo-img {
+  width: 250px; /* حجم الشعار */
+  height: auto;
+  display: block;
+  margin: 0 auto; /* للتمركز في المنتصف */
+  color: #f0f0f0;
+}
+
+/* ===== Hero Text ===== */
+.logo-main {
+  position: relative;
+  margin-bottom: 10px;
+  font-weight: 900;
+  font-size: 80px;
+  letter-spacing: -2px;
+  color: #ff7f50;  /* برتقالي على الأحمر */
+}
+
+.logo-main .logo-img {
+  width: 250px;     /* عرض مناسب */
+  max-width: 100%;  /* تجاوب مع الشاشات الصغيرة */
+  height: auto;     /* يحافظ على نسبة الارتفاع */
+  margin-bottom: 10px;
+  margin: 0 auto;
+  margin-top: -100px;
+  position: relative;
+  top: -80px;
+
+  
+}
+
+
+.subtitle {
+  font-size: 20px;
+  color: white;
+  margin: 5px 0;
+  font-weight: 600;
+    position: relative;
+  top: -20px;
+}
+
+.subtitleee {
+  font-size: 20px;
+  color: white;
+  margin: 5px 0;
+  font-weight: 400;
+}
+
+/* ===== Cards Section ===== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  position: relative;
+  top: -10px;
+  margin-top: -100px; /* تجعل البطاقات لاصقة في نهاية الهيرو */
+  z-index: 3;
+}
+
+.card-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.btn {
+  width: 110px;
+  height: 110px;
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; 
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  white-space: pre-line;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease-in-out;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 85%);
+  position: relative;
+  overflow: hidden;
+}
+
+/* تعديل أول وآخر بطاقة لتنسجم مع الهيرو */
+.card-wrapper:first-child .btn,
+.card-wrapper:last-child .btn {
+  clip-path: polygon(0 0, 100% 0, 100% 82%, 0 82%);
+}
+
+/* ===== Red Circle Icon (علامة + أو الكأس) ===== */
+  .circle-icon {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #d62828;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #8b0000;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+    z-index: 3;
+  }
+
+  .circle-icon i {
+    color: white;
+    font-size: 22px;
+    line-height: 1;
+  }
+
+/* ===== Colors for Cards ===== */
+.blue   { background: #00b0c4; }
+.orange { background: #FFC070; }
+.red    { background: #A90000; }
+.white  { background: #fff; color: #000; }
+.black  { background: #2f2f2f; }
+.teal   { background: #0076c4; }
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .hero-wrapper { padding: 50px 15px 120px; }
+  .logo-main { font-size: 60px; }
+  .subtitle { font-size: 18px; }
+  .cards { gap: 10px; }
+  .btn { width: 90px; height: 90px; font-size: 12px; }
+  .circle-icon { width: 40px; height: 40px; }
+}
+
+
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* توزيع متساوي */
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 80px; /* 👈 مسافة متساوية يمين وشمال */
+  gap: 60px;
+}
+
+.text-container {
+  flex: 1;
+  text-align: right;
+  padding-bottom: 20px;
+}
+.text-container h1 {
+  font-family: 'Cairo', sans-serif;
+  font-size: 2rem;
+  font-weight: 400; /* سميك */
+  margin-bottom: 10px;
+}
+
+.text-container h1 .highlight {
+  
+  font-weight: 700; /* 👈 بس "سين جيم" تكون Bold */
+  color: #333; /* 👈 لون أسمر (أغمق شوية من الرمادي) */
+}
+
+
+.text-container p {
+
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 1000px; /* 👈 يخلي الكلام على سطرين بس */
+  line-height: 1.6;
+  text-align: right;
+  white-space: normal;
+  margin: 0 ;
+  
+  width: 100%;
+}
+
+.circles {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0;
+  margin-top: 20px;
+}
+
+.circle {
+  border: 5px solid #c20f0f;
+  color: black;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  
+}
+
+.line {
+  flex-grow: 2;
+  height: 5px;
+  background-color: #860707;
+  max-width: 60px; /* 👈 طول الخطوط زي الصورة */
+  margin: 0 ;
+}
+
+.image-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  position: relative;
+}
+
+.image-container img {
+  width: 120%; /* 👈 أكبر شوية زي الصورة */
+  height: auto;
+  max-width: none;
+  position: relative;
+}
+
+  /* الفوتر ثابت */
+  .footer {
+    background-color: #656a70;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* الشمال: social + copyright */
+  .left-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding-left: 60px;
+    
+  }
+
+  .social-icons {
+    display: flex;
+    gap: 20px;
+    margin-right: 80px;
+
+  }
+
+  .social-icons a {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border-radius: 50%;
+    color: red;
+    font-size: 24px;
+    transition: background-color 0.3s;
+  }
+
+  .social-icons a:hover {
+    background-color: #eee;
+  }
+
+  .copyright {
+    color: white;
+    font-size: 14px;
+    
+    left: 80px;
+    
+  }
+  
+  .copyrighttt {
+    color: white;
+    font-size: 14px;
+     padding-left: 30px; /* زود القيمة حسب الحاجة */
+    
+
+    
+  }
+
+  /* اليمين: App Icons + Developed by */
+  .right-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+  }
+
+  .app-icons {
+    display: flex;
+    gap: 20px;
+  }
+
+  .app-icons img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .developed {
+    color: white;
+    font-size: 14px;
+  }
+
+  .developed a {
+    color: white;
+    text-decoration: none;
+    border-bottom: 0 solid transparent;
+    transition: border-bottom 0.3s;
+  }
+
+  .developed a:hover {
+    border-bottom: 2px solid white;
+  }
+  /* لضبط نوع الخط */
+  body {
+    font-family: Arial, sans-serif;
+  }
+    /* زر متدرج */
+    .btn-gradient {
+      background: linear-gradient(90deg, #ff1a1a 0%, #ffb36b 100%);
+    }

@@ -1,0 +1,2872 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Seen Jeem Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+
+<body class="bg-white min-h-screen flex flex-col justify-between">
+  <header class="bg-[#f7f7f7] flex justify-between items-center px-6 py-4">
+    <div class="flex items-center gap-6">
+      <a href="index.html">
+        <img src="https://seenjeemkw.com/assets/orangelogo-Dj91yT6V.svg" alt="شعار سين" class="logo-img">
+      </a>
+      <nav class="flex space-x-10 space-x-reverse text-black font-semibold">
+        <a class="text-2xl px-4 py-2 no-underline bg-[#8B0000] text-white rounded-full transition-all"
+          href="play.html">العب</a>
+        <a class="text-2xl px-4 py-2 hover:no-underline hover:bg-[#8B0000] hover:text-white hover:rounded-full transition-all"
+          href="conect.html">تواصل معنا</a>
+      </nav>
+    </div>
+    <a href="login.html" class="text-2xl text-black cursor-pointer  font-medium transition-colors">
+      دخول
+    </a>
+  </header>
+  <section class="hero-wrapper text-white">
+    <div class="subtitle text-5xl font-bold">إنشاء لعبة</div>
+    <div class="subtitleee text-3xl mt-4">لعبة جماعية تفاعلية نختبر فيها معرفتكم و ثقافتكم</div>
+    <div class="subtitleeee text-2xl mt-6 font-bold">
+      لإنشاء لعبة جديدة اضغط على ( لعبة جديدة ) <br>
+      و لاسترجاع الألعاب السابقة، اضغط على ( ألعابي )
+    </div>
+  </section>
+  <section class="cards">
+    <div class="card-wrapper">
+      <div class="btn flex items-center justify-center bg-[#00b0c4]">
+        <a href="special games.html">
+          <img src="images/games-especially-logo-CDiQRXrl.webp" alt="ألعاب خاصة" class="w-20 h-20 object-contain">
+        </a>
+      </div>
+    </div>
+
+    <div class="card-wrapper">
+      <div class="btn flex items-center justify-center bg-[#000000]">
+        <a href="rmadans.html">
+          <img src="images/ramadaniyat-logo-2irMXK4D.webp" alt="رمضانيات" class="w-20 h-20 object-contain">
+        </a>
+      </div>
+    </div>
+
+    <div class="card-wrapper relative">
+      <div class="circle-icon">
+        <i class="fa-solid fa-trophy"></i>
+      </div>
+      <a href="login.html">
+        <div
+          class="btn bg-white text-red-600 text-xl font-bold w-40 h-28 flex flex-col items-center justify-center rounded-2xl pt-6">
+          <span>إنشاء<br>بطولة</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="card-wrapper relative">
+      <div class="circle-icon">
+        <i class="fa-solid fa-plus"></i>
+      </div>
+      <a href="play.html">
+        <div
+          class="btn bg-red-600 text-white text-xl font-bold w-40 h-28 flex flex-col items-center justify-center rounded-2xl pt-6">
+          <span>إنشاء لعبة</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="card-wrapper">
+      <div class="btn flex items-center justify-center bg-[#f1c40f]">
+        <a href="seenkds.html">
+          <img src="images/download.webp" alt="تحميل" class="w-20 h-20 object-contain">
+        </a>
+      </div>
+    </div>
+
+    <div class="card-wrapper">
+      <div class="btn flex items-center justify-center bg-[#5856d6]">
+        <a href="seenstudent.html">
+          <img src="images/students.webp" alt="طلاب" class="w-20 h-20 object-contain">
+        </a>
+      </div>
+    </div>
+  </section>
+  <main class="flex-1 flex flex-col items-center px-6 py-12">
+    <h1 class="text-5xl font-extrabold mb-3 text-center">اختر الفئات</h1>
+    <p class="text-center text-2xl max-w-xl mb-8 leading-relaxed text-black-600">
+      ٣ فئات لفريقك، و ٣ فئات للفريق المنافس، بمجموع ٦ فئات بـ ٣٦ سؤال مختلف، اختاروا الفئات بعناية عشان تضمنون الفرصة
+      الأكبر للفوز
+    </p>
+    <!-- أعلام الدول -->
+    <div class="inline-flex items-center bg-gray-200 rounded-full px-3 py-2 mb-8 gap-2">
+      <button class="w-8 h-8 rounded-full overflow-hidden border border-gray-400">
+        <img src="https://flagcdn.com/w40/kw.png" alt="الكويت" class="w-full h-full object-cover" />
+      </button>
+      <button class="w-8 h-8 rounded-full overflow-hidden border border-gray-400">
+        <img src="https://flagcdn.com/w40/sa.png" alt="السعودية" class="w-full h-full object-cover" />
+      </button>
+      <button class="w-8 h-8 rounded-full overflow-hidden border border-gray-400">
+        <img src="https://flagcdn.com/w40/ae.png" alt="الإمارات" class="w-full h-full object-cover" />
+      </button>
+      <button class="w-8 h-8 rounded-full overflow-hidden border border-gray-400">
+        <img src="https://flagcdn.com/w40/qa.png" alt="قطر" class="w-full h-full object-cover" />
+      </button>
+      <button class="w-8 h-8 rounded-full overflow-hidden border border-gray-400">
+        <img src="https://flagcdn.com/w40/om.png" alt="عمان" class="w-full h-full object-cover" />
+      </button>
+      <button class="w-8 h-8 rounded-full overflow-hidden border border-gray-400">
+        <img src="https://flagcdn.com/w40/bh.png" alt="البحرين" class="w-full h-full object-cover" />
+      </button>
+      <button class="text-xs font-semibold text-gray-700 px-3 py-1 rounded-full bg-white border border-gray-300">
+        ALL
+      </button>
+    </div>
+
+    <!-- البحث -->
+    <div class="relative w-full max-w-xl mb-16">
+      <input type="text" placeholder="البحث باسم الفئة"
+        class="w-full h-10 pr-4 pl-20 rounded-full border border-gray-400 text-right text-lg font-semibold focus:outline-none focus:ring-2 focus:ring-red-700" />
+      <button
+        class="absolute top-0 left-0 h-10 w-16 bg-red-900 rounded-r-none rounded-l-full flex items-center justify-center text-white text-xl shadow-md">
+        <i class="fas fa-search"></i>
+      </button>
+    </div>
+
+    <h1 class="text-center text-5xl font-extrabold mb-6">الفئات الدائمة</h1>
+    <div class="max-w-6xl mx-auto grid grid-cols-2 sm:grid-cols-3 md:grid-cols-7 gap-4">
+      <!-- كارت: مجلس الأمة -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مجلس.jpg" alt="مجلس الأمة" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/kuwait.png" alt="علم الكويت" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">مجلس الأمة</p>
+        </div>
+      </div>
+
+      <!-- كارت: الإمارات -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الامارات.jpg" alt="الإمارات" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/emirates.png" alt="علم الإمارات" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">الإمارات</p>
+        </div>
+      </div>
+
+      <!-- كارت: قطر -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/قطر.jpg" alt="قطر" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/qatar.png" alt="علم قطر" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">قطر</p>
+        </div>
+      </div>
+
+      <!-- كارت: عمان -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عمان.jpg" alt="عمان" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/oman.jpeg" alt="علم عمان" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">عمان</p>
+        </div>
+      </div>
+
+      <!-- كارت: البحرين -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/البحرين.jpg" alt="البحرين" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/bahrain.jpeg" alt="علم البحرين" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">البحرين</p>
+        </div>
+      </div>
+
+      <!-- كارت: السعودية -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/السعوديه.jpg" alt="السعودية" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="علم السعودية" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">السعودية</p>
+        </div>
+      </div>
+
+      <!-- كارت: الكويت -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كويت.jpg" alt="الكويت" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/kuwait.png" alt="علم الكويت" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">الكويت</p>
+        </div>
+      </div>
+
+      <!-- كارت: تكنولوجيا -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/تكنولوجيا.jpg" alt="تكنولوجيا" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">تكنولوجيا</p>
+        </div>
+      </div>
+
+      <!-- كارت: معلومات عامة -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/معلومات عامه.jpg" alt="معلومات عامة" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">معلومات عامة</p>
+        </div>
+      </div>
+
+      <!-- كارت: تاريخ -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/تاريخ.jpg" alt="تاريخ" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">تاريخ</p>
+        </div>
+      </div>
+
+      <!-- كارت: عالم الشعر -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عالم الشعر.jpg" alt="عالم الشعر" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عالم الشعر</p>
+        </div>
+      </div>
+
+      <!-- كارت: لغة وأدب -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/لغه واداب.jpg" alt="لغة وأدب" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">لغة وأدب</p>
+        </div>
+      </div>
+
+      <!-- كارت: القرآن -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/القران.jpg" alt="القرآن" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">القرآن</p>
+        </div>
+      </div>
+
+      <!-- كارت: إسلامي -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/اسلامى.jpg" alt="إسلامي" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">إسلامي</p>
+        </div>
+      </div>
+
+      <!-- كارت: الغربيه -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الغربيه.jpg" alt="مجلس الأمة" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="الغربيه" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> الغربيه</p>
+        </div>
+      </div>
+
+      <!-- كارت: الشرقيه -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الشرقيه.jpg" alt="الشرقيه " class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="الشرقيه " class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6">الشرقيه </p>
+        </div>
+      </div>
+
+      <!-- كارت: عملات -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/العملات.jpg" alt="عملات" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عملات</p>
+        </div>
+      </div>
+
+      <!-- كارت: عالم الطيران -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عالم الطيران.jpg" alt="عالم الطيران" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عالم الطيران</p>
+        </div>
+      </div>
+
+      <!-- كارت: سياحه وسفر -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/سياحه وسفر.jpg" alt="سياحه وسفر" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">سياحه وسفر</p>
+        </div>
+      </div>
+
+      <!-- كارت: دول وعواصم -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/دول وعواصم.jpg" alt="دول وعواصم" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">دول وعواصم</p>
+        </div>
+      </div>
+
+      <!-- كارت: جغرافيا -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/جغرافيا.jpg" alt="جغرافيا" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">جغرافيا</p>
+        </div>
+      </div>
+
+      <!-- كارت: الجنوب -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الجنوب.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="الغربيه" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> الجنوب</p>
+        </div>
+      </div>
+
+      <!-- كارت: الوسطى -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الوسطى.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="الغربيه" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> الوسطى</p>
+        </div>
+      </div>
+
+
+      <!-- كارت: الحرمين -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الحرمين.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="الغربيه" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> الحرمين</p>
+        </div>
+      </div>
+
+      <!-- كارت: الشمال -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الشمال.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="الغربيه" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> الشمال</p>
+        </div>
+      </div>
+
+      <!-- كارت: شعارات -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/qatar.png" alt="الغربيه" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> شعارات</p>
+        </div>
+      </div>
+
+      <!-- كارت: شعارات عالميه -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات عالميه.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> شعارات عالميه</p>
+        </div>
+      </div>
+      <!-- كارت: شعارات سعوديه -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات سعوديه.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> شعارات سعوديه</p>
+        </div>
+      </div>
+      <!-- كارت: شعارات بحرينيه -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات بحرينيه.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/bahrain.jpeg" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> شعارات بحرينيه</p>
+        </div>
+      </div>
+      <!-- كارت: منتجات -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/منتجاتjpg.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/kuwait.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> منتجات </p>
+        </div>
+      </div>
+      <!-- كارت: شارع المطاعم -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شارع المطاعم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/kuwait.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> شارع المطاعم </p>
+        </div>
+      </div>
+      <!--  كارت: مطاعم السعوديه -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مطاعم السعوديه.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> مطاعم السعودية </p>
+        </div>
+      </div>
+      <!--  كارت:  سوبر ماركت -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/سوبر ماركت.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> سوبر ماركت </p>
+        </div>
+      </div>
+
+      <!--  كارت:   مطاعم الامارات -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مطاعم الامارات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/emirates.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> مطاعم الإمارات </p>
+        </div>
+      </div>
+      <!--  كارت:  الجمعية -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/جمعيه.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/emirates.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> الجمعية </p>
+        </div>
+      </div>
+      <!--  كارت:  مطاعم البحرين -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مطاعم البحرين.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/bahrain.jpeg" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> مطاعم البحرين </p>
+        </div>
+      </div>
+      <!--  كارت:  مطاعم قطر -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مطاعم قطر.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/qatar.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> مطاعم قطر </p>
+        </div>
+      </div>
+      <!--  كارت:  مقاضي البيت -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مقاضي البيت.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/oman.jpeg" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> مقاضي البيت </p>
+        </div>
+      </div>
+      <!--  كارت: عطور عربيه -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عطور.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> عطور عربية </p>
+        </div>
+      </div>
+      <!--  كارت: طب عام -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/طب عام.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> طب عام </p>
+        </div>
+      </div>
+
+      <!--  كارت: طب اسنان -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/طب اسنان.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> طب اسنان </p>
+        </div>
+      </div>
+      <!--  كارت:  امثال والغاز -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/امثال والغاز.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/kuwait.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> أمثال و ألغاز</p>
+        </div>
+      </div>
+      <!--  كارت:  لغز ومثل -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/لغز ومثل.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/saudi-arabia.png" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> لغز ومثل</p>
+        </div>
+      </div>
+      <!--  كارت:  الغاز  -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الغاز.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> ألغاز</p>
+        </div>
+      </div>
+      <!-- فن خليجي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/فن خليجي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> فن خليجي</p>
+        </div>
+      </div>
+      <!--مقاطع فن خليجي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مقاطع فن خليجي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> مقاطع فن خليجي</p>
+        </div>
+      </div>
+      <!--  كارت:   فن بحرينى -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/فن بحرينى.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <div
+            class="absolute -top-6 left-1/2 transform -translate-x-1/2 w-12 h-12 rounded-full overflow-hidden border-2 border-white shadow">
+            <img src="icons/bahrain.jpeg" alt="" class="w-full h-full object-cover">
+          </div>
+          <p class="text-white font-bold text-base mt-6"> فن بحرينى</p>
+        </div>
+      </div>
+      <!-- فن عربي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/فن عربي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> فن عربي</p>
+        </div>
+      </div>
+      <!-- مقاطع فن عربي -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مقاطع فن عربي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> مقاطع فن عربي </p>
+        </div>
+      </div>
+      <!-- قصه فيلم عربي -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/قصه فيلم عربي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> قصه فيلم عربي</p>
+        </div>
+      </div>
+      <!-- فن تركي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/فن تركى.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> فن تركى</p>
+        </div>
+      </div>
+      <!-- فن اجنبي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/فن اجنبي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> فن اجنبي</p>
+        </div>
+      </div>
+      <!--مقاطع فن اجنبي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مقاطع فن أجنبي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> مقاطع فن اجنبي</p>
+        </div>
+      </div>
+
+      <!-- قصه فيلم اجنبي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/قصة فيلم أجنبي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> قصه فيلم اجنبي</p>
+        </div>
+      </div>
+      <!-- طاقم الفيلم-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/طاقم الفيلم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> طاقم الفيلم</p>
+        </div>
+      </div>
+      <!-- Bollywood-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Bollywood.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> Bollywood</p>
+        </div>
+      </div>
+      <!-- شنو اسم الشخصية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شنو اسم الشخصية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> شنو اسم الشخصية</p>
+        </div>
+      </div>
+      <!-- صوت المشهور-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/صوت المشهور.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> صوت المشهور</p>
+        </div>
+      </div>
+      <!-- مين المؤثر-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مين المؤثر.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> مين المؤثر</p>
+        </div>
+      </div>
+      <!-- منو المشهور-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/منو المشهور.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> منو المشهور</p>
+        </div>
+      </div>
+      <!-- ولا كلمة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/ولا كلمة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> ولا كلمة</p>
+        </div>
+      </div>
+      <!-- ولا كلمة كروية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/ولا كلمة كروية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> ولا كلمة كروية</p>
+        </div>
+      </div>
+      <!--Marvel-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Marvel.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> Marvel</p>
+        </div>
+      </div>
+      <!--DC-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/DC.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> DC</p>
+        </div>
+      </div>
+      <!--أنمي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أنمي.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> أنمي</p>
+        </div>
+      </div>
+      <!--سبيستون-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/سبيستون.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> سبيستون</p>
+        </div>
+      </div>
+      <!--بباي قديم-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بباي قديم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> بباي قديم</p>
+        </div>
+      </div>
+      <!--بباي -->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بـباي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> بباي</p>
+        </div>
+      </div>
+
+      <!--أغاني-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أغاني.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> أغاني</p>
+        </div>
+      </div>
+
+
+      <!--أغاني بحرينية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أغاني بحرينية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> أغاني بحرينية</p>
+        </div>
+      </div>
+      <!--Songs-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Songs.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> Songs</p>
+        </div>
+      </div>
+
+
+      <!--بنات وبس-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بنات وبس.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> بنات وبس</p>
+        </div>
+      </div>
+
+
+      <!--براندات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/براندات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6"> براندات</p>
+        </div>
+      </div>
+
+      <!--Cosmetics-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Cosmetics.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Cosmetics</p>
+        </div>
+      </div>
+
+      <!--زينة وخزينة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/زينة وخزينة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">زينة وخزينة</p>
+        </div>
+      </div>
+
+      <!--Video Games-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Video Games.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Video Games</p>
+        </div>
+      </div>
+
+      <!--مصارعة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مصارعة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مصارعة</p>
+        </div>
+      </div>
+
+      <!--كرة قدم عالمية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كرة قدم عالمية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كرة قدم عالمية</p>
+        </div>
+      </div>
+
+      <!--مسيرة لاعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسيرة لاعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسيرة لاعب</p>
+        </div>
+      </div>
+
+      <!--Video Games-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Video Games.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Video Games</p>
+        </div>
+      </div>
+
+
+      <!--رقم اللاعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/رقم اللاعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">رقم اللاعب</p>
+        </div>
+      </div>
+
+      <!--من هو اللاعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/من هو اللاعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">من هو اللاعب</p>
+        </div>
+      </div>
+
+      <!--اسم اللاعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/اسم اللاعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">اسم اللاعب</p>
+        </div>
+      </div>
+
+      <!--من سجل الهدف-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/من سجل الهدف.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">من سجل الهدف</p>
+        </div>
+      </div>
+
+      <!--الدوري الكويتي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الدوري الكويتي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">الدوري الكويتي</p>
+        </div>
+      </div>
+
+
+
+      <!--تحدي اللاعبين-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/تحدي اللاعبين.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">تحدي اللاعبين</p>
+        </div>
+      </div>
+
+
+      <!--الدوري السعودي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الدوري السعودي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">الدوري السعودي</p>
+        </div>
+      </div>
+
+
+
+      <!--المنتخب السعودي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/المنتخب السعودي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">المنتخب السعودي</p>
+        </div>
+      </div>
+
+
+      <!--كرة قدم بحرينية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كرة قدم بحرينية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كرة قدم بحرينية</p>
+        </div>
+      </div>
+
+
+      <!--كرة قدم عمانية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كرة قدم عمانية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كرة قدم عمانية</p>
+        </div>
+      </div>
+
+      <!--كرة قدم قطرية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كرة قدم قطرية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كرة قدم قطرية</p>
+        </div>
+      </div>
+      <!--كرة قدم إماراتية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كرة قدم إماراتية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كرة قدم إماراتية</p>
+        </div>
+      </div>
+      <!--شعارات كُروية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات كُروية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شعارات كُروية</p>
+        </div>
+      </div>
+      <!--أطقم اللاعبين-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أطقم اللاعبين.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أطقم اللاعبين</p>
+        </div>
+      </div>
+
+      <!--اسم الدوري-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/اسم الدوري.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">اسم الدوري</p>
+        </div>
+      </div>
+
+      <!--NBA-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/NBA.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">NBA</p>
+        </div>
+      </div>
+      <!--UFC-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/UFC.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">UFC</p>
+        </div>
+      </div>
+      <!--رياضة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/رياضة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">رياضة</p>
+        </div>
+      </div>
+      <!--سيارات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/سيارات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">سيارات</p>
+        </div>
+      </div>
+      <!--ركز شوي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/ركز شوي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">ركز شوي</p>
+        </div>
+      </div>
+      <!--حروف-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/حروف.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">حروف</p>
+        </div>
+      </div>
+      <!--كلمات معكوسة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كلمات معكوسة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كلمات معكوسة</p>
+        </div>
+      </div>
+      <!--خمن الصورة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/خمن الصورة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">خمن الصورة</p>
+        </div>
+      </div>
+      <!--Ai-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Ai.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Ai</p>
+        </div>
+      </div>
+      <!--دعايات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/دعايات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">دعايات</p>
+        </div>
+      </div>
+      <!--أهل البر-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أهل البر.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أهل البر</p>
+        </div>
+      </div>
+      <!--أهل البحر-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أهل البحر.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أهل البحر</p>
+        </div>
+      </div>
+      <!--عالم الساعات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عالم الساعات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عالم الساعات</p>
+        </div>
+      </div>
+      <!--مسابيح-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسابيح.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسابيح</p>
+        </div>
+      </div>
+      <!--رؤساء الدول-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/رؤساء الدول.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">رؤساء الدول</p>
+        </div>
+      </div>
+      <!--أعلام-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أعلام.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أعلام</p>
+        </div>
+      </div>
+      <!--عواصم-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عواصم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عواصم</p>
+        </div>
+      </div>
+      <!--خرايط-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/خرايط.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">خرايط</p>
+        </div>
+      </div>
+      <!--لغات ولهجات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/لغات ولهجات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">لغات ولهجات</p>
+        </div>
+      </div>
+      <!--لهجات سعودية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/لهجات سعودية.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">لهجات سعودية</p>
+        </div>
+      </div>
+      <!--مجمعات الكويت-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مجمعات الكويت.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مجمعات الكويت</p>
+        </div>
+      </div>
+      <!--بنات الكويت-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بنات الكويت.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">بنات الكويت</p>
+        </div>
+      </div>
+      <!--بنات السعودية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بنات السعودية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">بنات السعودية</p>
+        </div>
+      </div>
+      <!--بنات الإمارات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بنات الإمارات.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">بنات الإمارات</p>
+        </div>
+      </div>
+      <!--موسم الرياض-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/موسم الرياض.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">موسم الرياض</p>
+        </div>
+      </div>
+      <!--حلا وقهوة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/حلا وقهوة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">حلا وقهوة</p>
+        </div>
+      </div>
+      <!--غناوي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/غناوي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">غناوي</p>
+        </div>
+      </div>
+      <!--كلثوميات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كلثوميات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كلثوميات</p>
+        </div>
+      </div>
+      <!--عدنيات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عدنيات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عدنيات</p>
+        </div>
+      </div>
+      <!--فرقة ميامي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/فرقة ميامي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">فرقة ميامي</p>
+        </div>
+      </div>
+      <!--أغاني وطنية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أغاني وطنية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أغاني وطنية</p>
+        </div>
+      </div>
+      <!--عبدالكريم عبدالقادر-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عبدالكريم عبدالقادر.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عبدالكريم عبدالقادر</p>
+        </div>
+      </div>
+      <!--عبدالله الرويشد-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عبدالله الرويشد.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عبدالله الرويشد</p>
+        </div>
+      </div>
+      <!--نبيل شعيل-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/نبيل شعيل.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">نبيل شعيل</p>
+        </div>
+      </div>
+      <!--محمد عبده-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/محمد عبده.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">محمد عبده</p>
+        </div>
+      </div>
+      <!--أبوبكر سالم-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أبوبكر سالم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أبوبكر سالم</p>
+        </div>
+      </div>
+      <!--عبادي الجوهر-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عبادي الجوهر.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عبادي الجوهر</p>
+        </div>
+      </div>
+      <!--راشد الماجد-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/راشد الماجد.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">راشد الماجد</p>
+        </div>
+      </div>
+      <!--عبدالمجيد عبدالله-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عبدالمجيد عبدالله.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عبدالمجيد عبدالله</p>
+        </div>
+      </div>
+      <!--خالد عبدالرحمن-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/خالد عبدالرحمن.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">خالد عبدالرحمن</p>
+        </div>
+      </div>
+      <!--رابح صقر-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/رابح صقر.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">رابح صقر</p>
+        </div>
+      </div>
+      <!--فرقة الأخوة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/فرقة الأخوة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">فرقة الأخوة</p>
+        </div>
+      </div>
+      <!--حسين الجسمي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/حسين الجسمي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">حسين الجسمي</p>
+        </div>
+      </div>
+      <!--ماجد المهندس-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/ماجد المهندس.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">ماجد المهندس</p>
+        </div>
+      </div>
+      <!--مطرف المطرف-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مطرف المطرف.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مطرف المطرف</p>
+        </div>
+      </div>
+      <!--بدر الشعيبي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بدر الشعيبي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">بدر الشعيبي</p>
+        </div>
+      </div>
+      <!--عايض-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/عايض.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">عايض</p>
+        </div>
+      </div>
+      <!--آدم-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/آدم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">آدم</p>
+        </div>
+      </div>
+      <!--نوال-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/نوال.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">نوال</p>
+        </div>
+      </div>
+      <!--أحلام-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أحلام.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أحلام</p>
+        </div>
+      </div>
+      <!--أنغام-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أنغام.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أنغام</p>
+        </div>
+      </div>
+      <!--شيرين-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شيرين.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شيرين</p>
+        </div>
+      </div>
+      <!--اصالة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/اصالة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">اصالة</p>
+        </div>
+      </div>
+      <!--أليسا-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أليسا.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أليسا</p>
+        </div>
+      </div>
+      <!--الحيالة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الحيالة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">الحيالة</p>
+        </div>
+      </div>
+      <!--طاش ما طاش-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/طاش ما طاش.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">طاش ما طاش</p>
+        </div>
+      </div>
+      <!--سوالف طفاش-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/سوالف طفاش.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">سوالف طفاش</p>
+        </div>
+      </div>
+      <!--أمنا رويحة الجنة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أمنا رويحة الجنة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Video Games</p>
+        </div>
+      </div>
+      <!--أم البنات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أم البنات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Video Games</p>
+        </div>
+      </div>
+      <!--ساهر الليل-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/ساهر الليل.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">ساهر الليل</p>
+        </div>
+      </div>
+      <!--زوارة الخميس-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/زوارة الخميس.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">زوارة الخميس</p>
+        </div>
+      </div>
+      <!--صديقات العمر-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/صديقات العمر.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">صديقات العمر</p>
+        </div>
+      </div>
+      <!--أميمة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أميمة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أميمة</p>
+        </div>
+      </div>
+      <!--كنة الشام-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كنة الشام.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كنة الشام</p>
+        </div>
+      </div>
+      <!--خريف القلب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/خريف القلب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">خريف القلب</p>
+        </div>
+      </div>
+      <!--شباب البومب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شباب البومب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شباب البومب</p>
+        </div>
+      </div>
+      <!--شارع الأعشى-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شارع الأعشى.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شارع الأعشى</p>
+        </div>
+      </div>
+      <!--حسن ونور السنا-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/حسن ونور السنا.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">حسن ونور السنا</p>
+        </div>
+      </div>
+      <!--الزير سالم-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الزير سالم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">الزير سالم</p>
+        </div>
+      </div>
+      <!--باب الحارة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/باب الحارة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">باب الحارة</p>
+        </div>
+      </div>
+      <!--قيامة أرطغرل-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/قيامة أرطغرل.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">قيامة أرطغرل</p>
+        </div>
+      </div>
+      <!--المؤسس عثمان-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/المؤسس عثمان.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">المؤسس عثمان</p>
+        </div>
+      </div>
+      <!--الحفرة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الحفرة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">الحفرة</p>
+        </div>
+      </div>
+      <!--مشاهير صغار-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مشاهير صغار.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مشاهير صغار</p>
+        </div>
+      </div>
+      <!--لاعبين صغار-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/لاعبين صغار.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">لاعبين صغار</p>
+        </div>
+      </div>
+      <!--كأس الخليج-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كأس الخليج.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كأس الخليج</p>
+        </div>
+      </div>
+      <!--أين الكرة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أين الكرة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أين الكرة</p>
+        </div>
+      </div>
+      <!--PL 24/25-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/PL 2425.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">PL 24/25</p>
+        </div>
+      </div>
+      <!--UCL 24/25-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/UCL 2425.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">UCL 24/25</p>
+        </div>
+      </div>
+      <!--الكلاسيكو-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/الكلاسيكو.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">الكلاسيكو</p>
+        </div>
+      </div>
+      <!--ملاعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/ملاعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">ملاعب</p>
+        </div>
+      </div>
+      <!--تشكيلات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/تشكيلات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">تشكيلات</p>
+        </div>
+      </div>
+      <!--خمن اللاعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/خمن اللاعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">خمن اللاعب</p>
+        </div>
+      </div>
+      <!--خمن الصورة كروية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/خمن الصورة كروية.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">خمن الصورة كروية</p>
+        </div>
+      </div>
+      <!--كرة يد-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/كرة يد.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">كرة يد</p>
+        </div>
+      </div>
+      <!--تنس-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/تنس.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">تنس </p>
+        </div>
+      </div>
+      <!--بادل-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/بادل.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">بادل</p>
+        </div>
+      </div>
+      <!--Bodybuilding-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Bodybuilding.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Bodybuilding</p>
+        </div>
+      </div>
+      <!--Formula 1-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Formula 1.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Formula 1</p>
+        </div>
+      </div>
+      <!--أفلام كلاسيك-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أفلام كلاسيك.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أفلام كلاسيك</p>
+        </div>
+      </div>
+      <!--أفلام رعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أفلام رعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أفلام رعب</p>
+        </div>
+      </div>
+      <!--The Sopranos-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/The Sopranos.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">The Sopranos</p>
+        </div>
+      </div>
+      <!--Big Bang Theory-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Big Bang Theory.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Big Bang Theory</p>
+        </div>
+      </div>
+      <!--The Office-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/The Office.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">The Office</p>
+        </div>
+      </div>
+      <!--Friends-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Friends.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Friends</p>
+        </div>
+      </div>
+      <!--The Boys-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/The Boys.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">The Boys</p>
+        </div>
+      </div>
+      <!--Game Of Thrones-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Game Of Thrones.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Game Of Thrones</p>
+        </div>
+      </div>
+      <!--House of the Dragon-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/House of the Dragon.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">House of the Dragon</p>
+        </div>
+      </div>
+      <!--Breaking Bad-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Breaking Bad.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Breaking Bad</p>
+        </div>
+      </div>
+      <!--Prison Break-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Prison Break.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Prison Break</p>
+        </div>
+      </div>
+      <!--Dexter-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Dexter.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Dexter</p>
+        </div>
+      </div>
+      <!--The Walking Dead-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/The Walking Dead.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">The Walking Dead</p>
+        </div>
+      </div>
+      <!--Vikings-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Vikings.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Vikings</p>
+        </div>
+      </div>
+      <!--From-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/From.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">From</p>
+        </div>
+      </div>
+      <!--Dark-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Dark.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Dark</p>
+        </div>
+      </div>
+      <!--Cobra Kai-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Cobra Kai.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Cobra Kai</p>
+        </div>
+      </div>
+      <!--Better Call Saul-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Better Call Saul.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Better Call Saul</p>
+        </div>
+      </div>
+      <!--Harry Potter-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Harry Potter.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Harry Potter</p>
+        </div>
+      </div>
+      <!--Lord of the Rings-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Lord of the Rings.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Lord of the Rings</p>
+        </div>
+      </div>
+      <!--Star Wars-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Star Wars.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Star Wars</p>
+        </div>
+      </div>
+      <!--Squid Game-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Squid Game.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Squid Game</p>
+        </div>
+      </div>
+      <!--مسرح بوعدنان-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسرح بوعدنان.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسرح بوعدنان</p>
+        </div>
+      </div>
+      <!--مسرح الرشود-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسرح الرشود.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسرح الرشود</p>
+        </div>
+      </div>
+      <!--داووديات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/داووديات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">داووديات</p>
+        </div>
+      </div>
+      <!--مسرح الرعب-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسرح الرعب.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسرح الرعب</p>
+        </div>
+      </div>
+      <!--مسرح طارق-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسرح طارق.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسرح طارق</p>
+        </div>
+      </div>
+      <!--مسرح البلام-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسرح البلام.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسرح البلام</p>
+        </div>
+      </div>
+      <!--مسرح هدى حسين-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسرح هدى حسين.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسرح هدى حسين</p>
+        </div>
+      </div>
+      <!--Trend-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Trend.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Trend</p>
+        </div>
+      </div>
+      <!--مسرح زين-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسرح زين.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسرح زين</p>
+        </div>
+      </div>
+      <!--تحدي الفنانين-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/تحدي الفنانين.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">تحدي الفنانين</p>
+        </div>
+      </div>
+      <!--مسلسلات رمضانية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مسلسلات رمضانيه.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مسلسلات رمضانية</p>
+        </div>
+      </div>
+      <!--إعلانات وبرامج-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/اعلانات وبرامج.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">إعلانات وبرامج</p>
+        </div>
+      </div>
+      <!--رمضان شريف-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/رمضان شريف.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">رمضان شريف</p>
+        </div>
+      </div>
+      <!--شعارات قطرية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات قطرية.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شعارات قطرية</p>
+        </div>
+      </div>
+      <!--مجمعات الإمارات-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مجمعات الإمارات.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مجمعات الإمارات</p>
+        </div>
+      </div>
+      <!--شعارات إماراتية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات إماراتية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شعارات إماراتية</p>
+        </div>
+      </div>
+      <!--زنجبار-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/زنجبار.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">زنجبار</p>
+        </div>
+      </div>
+      <!--شخصيات عمانية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شخصيات عمانيه.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شخصيات عمانية</p>
+        </div>
+      </div>
+      <!--براندات عمانية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/براندات عمانية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">براندات عمانية</p>
+        </div>
+      </div>
+      <!--معالم عمانية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/معالم عمانية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">معالم عمانية</p>
+        </div>
+      </div>
+      <!--مطاعم عمان-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مطاعم عمان.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مطاعم عمان</p>
+        </div>
+      </div>
+      <!--شعارات عمانية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شعارات عمانية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شعارات عمانية</p>
+        </div>
+      </div>
+      <!--أمثال عمانية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أمثال عمانية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أمثال عمانية</p>
+        </div>
+      </div>
+      <!--النواخذة-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/النواخذة.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">النواخذة</p>
+        </div>
+      </div>
+      <!--Falcons-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Falcons.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Falcons</p>
+        </div>
+      </div>
+      <!--السيرة النبوية-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/السيرة النبوية.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">السيرة النبوية</p>
+        </div>
+      </div>
+      <!--قصص الأنبياء-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/قصص الأنبياء.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">قصص الأنبياء</p>
+        </div>
+      </div>
+      <!--جزء عم-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/جزء عم.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">جزء عم</p>
+        </div>
+      </div>
+      <!--من القارئ-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/من القارئ.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">من القارئ</p>
+        </div>
+      </div>
+      <!--أناشيد-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أناشيد.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أناشيد</p>
+        </div>
+      </div>
+      <!--أحاديث-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/أحاديث.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">أحاديث</p>
+        </div>
+      </div>
+      <!--مرور الكويت-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/مرور الكويت.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">مرور الكويت</p>
+        </div>
+      </div>
+      <!--نفط الكويت-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/نفط الكويت.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">نفط الكويت</p>
+        </div>
+      </div>
+      <!--شخصية أنمي-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/شخصية أنمي.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">شخصية أنمي</p>
+        </div>
+      </div>
+      <!--Naruto-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Naruto.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Naruto</p>
+        </div>
+      </div>
+      <!--Attack on Titan-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Attack on Titan.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Attack on Titan</p>
+        </div>
+      </div>
+      <!--One Piece-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/One Piece.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">One Piece</p>
+        </div>
+      </div>
+      <!--Valorant-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Valorant.jpg" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Bodybuilding</p>
+        </div>
+      </div>
+      <!--Peaky Blinders-->
+      <div class="rounded-2xl overflow-hidden shadow-md bg-white relative">
+        <div class="absolute top-2 left-2 w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center">
+          <i class="fas fa-info text-white text-base"></i>
+        </div>
+        <img src="images/Peaky Blinders.png" alt="" class="w-full h-48 object-cover">
+        <div class="bg-orange-500 w-full py-4 text-center relative">
+          <p class="text-white font-bold text-base mt-6">Peaky Blinders</p>
+        </div>
+      </div>
+    </div>
+    <!-- قسم تحديد معلومات الفرق -->
+    <section class="max-w-4xl mx-auto px-6 py-12">
+      <h2 class="text-2xl font-semibold mb-12 text-center">حدد معلومات الفرق</h2>
+      <!-- اسم اللعبة -->
+      <div class="max-w-md mx-auto mb-20">
+        <input type="text" placeholder="اسم اللعبة"
+          class="w-full border border-gray-400 rounded-full py-3 px-5 text-right placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-300" />
+      </div>
+      <!-- الفرق -->
+      <div class="flex flex-col md:flex-row md:justify-between gap-12 max-w-4xl mx-auto mb-20">
+        <!-- الفريق الأول -->
+        <div class="flex-1">
+          <h3 class="text-xl mb-4 text-right">الفريق الأول</h3>
+          <input type="text" placeholder="اسم الفريق"
+            class="w-full border border-gray-400 rounded-full py-3 px-5 text-right placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-300 mb-4" />
+          <div class="flex items-center justify-between border border-gray-400 rounded-full py-3 px-5">
+            <button class="w-10 h-10 bg-black text-white rounded-full flex items-center justify-center"
+              aria-label="زيادة عدد الفريق الأول">
+              <i class="fas fa-plus"></i>
+            </button>
+            <span class="text-center flex-1">1</span>
+            <button class="w-10 h-10 bg-black text-white rounded-full flex items-center justify-center"
+              aria-label="نقص عدد الفريق الأول">
+              <i class="fas fa-minus"></i>
+            </button>
+          </div>
+        </div>
+        <!-- الفريق الثاني -->
+        <div class="flex-1">
+          <h3 class="text-xl mb-4 text-right">الفريق الثاني</h3>
+          <input type="text" placeholder="اسم الفريق"
+            class="w-full border border-gray-400 rounded-full py-3 px-5 text-right placeholder-gray-600 focus:outline-none focus:ring-2 focus:ring-gray-300 mb-4" />
+          <div class="flex items-center justify-between border border-gray-400 rounded-full py-3 px-5">
+            <button class="w-10 h-10 bg-black text-white rounded-full flex items-center justify-center"
+              aria-label="زيادة عدد الفريق الثاني">
+              <i class="fas fa-plus"></i>
+            </button>
+            <span class="text-center flex-1">1</span>
+            <button class="w-10 h-10 bg-black text-white rounded-full flex items-center justify-center"
+              aria-label="نقص عدد الفريق الثاني">
+              <i class="fas fa-minus"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- زر البدء -->
+      <div class="text-center">
+        <button class="btn-gradient text-white text-lg rounded-full py-4 px-16 font-normal" type="button">
+          ابدأ اللعب
+        </button>
+      </div>
+    </section>
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // كل أزرار الزيادة
+        const plusButtons = document.querySelectorAll("button[aria-label^='زيادة']");
+        // كل أزرار النقص
+        const minusButtons = document.querySelectorAll("button[aria-label^='نقص']");
+
+        // زرار الزيادة
+        plusButtons.forEach(btn => {
+          btn.addEventListener("click", () => {
+            const counter = btn.parentElement.querySelector("span");
+            let value = parseInt(counter.textContent.trim());
+            counter.textContent = value + 1;
+          });
+        });
+
+        // زرار النقص
+        minusButtons.forEach(btn => {
+          btn.addEventListener("click", () => {
+            const counter = btn.parentElement.querySelector("span");
+            let value = parseInt(counter.textContent.trim());
+            if (value > 1) {
+              counter.textContent = value - 1;
+            }
+          });
+        });
+      });
+    </script>
+    <!--footer-->
+    <div class="footer">
+      <div class="right-section">
+        <div class="app-icons">
+          <img src="images/apple.svg" alt="Apple" />
+          <img src="images/androdd.svg" alt="Apple" />
+        </div>
+        <div class="developed">
+          Developed by <a href="#">Excellent WebWorld</a>
+        </div>
+      </div>
+      <div class="left-section">
+        <div class="social-icons">
+
+          <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+          <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+        <div class="copyrighttt">
+          © Copyright 2025 Seen Jeem - All Rights Reserved
+        </div>
+      </div>
+    </div>
+</body>
+
+</html>

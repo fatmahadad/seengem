@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <title>Seen Jeem Login</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="home.css">
+</head>
+
+<body class="bg-white min-h-screen flex flex-col justify-between">
+  <header class="bg-[#f7f7f7] flex justify-between items-center px-6 py-4">
+    <div class="flex items-center gap-6">
+      <a href="index.html">
+        <img src="https://seenjeemkw.com/assets/orangelogo-Dj91yT6V.svg" alt="شعار سين" class="logo-img">
+      </a>
+      <nav class="flex space-x-10 space-x-reverse text-black font-semibold">
+        <a class="text-2xl px-4 py-2 hover:no-underline hover:bg-[#8B0000] hover:text-white hover:rounded-full transition-all"
+          href="play.html">العب</a>
+        <a class="text-2xl px-4 py-2 hover:no-underline hover:bg-[#8B0000] hover:text-white hover:rounded-full transition-all bg-[#8B0000] text-white rounded-full"
+          href="conect.html">تواصل معنا</a>
+      </nav>
+    </div>
+    <a href="login.html" class="text-2xl text-black cursor-pointer  font-medium transition-colors">
+      دخول
+    </a>
+  </header>
+  <!-- Main content -->
+  <main class="flex-grow flex justify-center items-center px-4 py-12">
+    <form
+      class="bg-white shadow-lg rounded-xl p-8 max-w-md w-full space-y-5 transform transition duration-300 hover:shadow-2xl hover:scale-[1.02]"
+      aria-label="نموذج اتصل بنا">
+      <h2 class="text-center text-[24px] font-extrabold text-[#8b0000] ">اتصل بنا</h2>
+      <input type="text" placeholder="أدخل اسمك"
+        class="w-full border border-gray-300 rounded-md px-4 py-2 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#8b0000]"
+        aria-label="أدخل اسمك" />
+      <input type="email" placeholder="البريد الإلكتروني"
+        class="w-full border border-gray-300 rounded-md px-4 py-2 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#8b0000]"
+        aria-label="البريد الإلكتروني" />
+      <select
+        class="w-full border border-gray-300 rounded-md px-4 py-2 text-gray-700 focus:outline-none focus:ring-2 focus:ring-[#8b0000]"
+        aria-label="اختر الدولة">
+        <option value="kw" selected> Kuwait (+965) </option>
+        <option value="sa"> Saudi Arabia (+966) </option>
+        <option value="ae"> United Arab Emirates (+971) </option>
+        <option value="eg"> Egypt (+20) </option>
+      </select>
+      <input type="tel" placeholder="رقم التلفون"
+        class="w-full border border-gray-300 rounded-md px-4 py-2 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-[#8b0000]"
+        aria-label="رقم التلفون" />
+      <textarea rows="4" placeholder="رسالتك"
+        class="w-full border border-gray-300 rounded-md px-4 py-2 placeholder-gray-400 resize-none focus:outline-none focus:ring-2 focus:ring-[#8b0000]"
+        aria-label="رسالتك"></textarea>
+      <button type="submit"
+        class="w-full py-2 rounded-md text-white font-medium bg-gradient-to-r from-red-600 via-red-500 to-orange-400 hover:from-red-700 hover:to-orange-500 transition-colors"
+        aria-label="إرسال">
+        إرسال
+      </button>
+    </form>
+  </main>
+  <!--footer-->
+  <div class="footer">
+    <div class="right-section">
+      <div class="app-icons">
+        <img src="images/apple.svg" alt="Apple" />
+        <img src="images/androdd.svg" alt="Apple" />
+      </div>
+      <div class="developed">
+        Developed by <a href="#">Excellent WebWorld</a>
+      </div>
+    </div>
+    <div class="left-section">
+      <div class="social-icons">
+
+        <a href="#" title="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+      </div>
+      <div class="copyrighttt">
+        © Copyright 2025 Seen Jeem - All Rights Reserved
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

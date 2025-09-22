@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>See Jim</title>
+  <!-- خط Cairo -->
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .ramadan-home-banner {
+      clip-path: ellipse(127% 65.5% at 50% 35%);
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-white">
+  <div id="root" class="min-h-screen flex flex-col">
+    <div class="Toastify"></div>
+    <header class="w-full">
+      <div class="bg-[#EFEFEF] py-2.5 sm:py-4 relative">
+        <div class="px-4 sm:px-5 4xl:px-10">
+          <div class="flex justify-between items-center md:text-lg xl:text-xl 2xl:text-2xl 4xl:text-3xl w-full">
+            <div class="flex items-center gap-4 2xl:gap-16 4xl:gap-20">
+
+              <a class="w-8 sm:w-14 2xl:w-20 4xl:w-24 h-14 2xl:h-20 4xl:h-24 grid place-content-center" href="index.html">
+                <img src="images/orangelogo-Dj91yT6V.svg" alt="sim jeem Logo">
+              </a>
+              <button id="menu-btn" type="button" class="block md:hidden">
+                <img src="images/mnue.svg" class="min-w-6 sm:min-w-8" alt="Menu Icon">
+              </button>
+
+              <nav class="hidden md:block">
+                <ul class="flex font-bold items-center gap-3 lg:gap-5">
+                  <li>
+                    <a href="/start-game" class="relative group">
+                      <span
+                        class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+                        العب
+                      </span>
+                    </a>
+                  </li>
+                  <li class="hidden">
+                    <a href="/" class="relative group">
+                      <span
+                        class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+                        Our Story
+                      </span>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="/contact-us" class="relative group">
+                      <span
+                        class="transition-colors duration-300 group-hover:bg-red-700 group-hover:text-white px-3 py-2 rounded-full">
+                        تواصل معنا
+                      </span>
+                    </a>
+                  </li>
+                </ul>
+              </nav>
+            </div>
+            <div class="flex items-center">
+              <a class="whitespace-nowrap font-bold text-gray-700 hover:text-orange-600 transition"
+                href="/login">دخول</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="nav-menu" class="hidden flex-col space-y-3 bg-white shadow-lg p-4 absolute top-full right-0 w-48">
+        <a class="block nav-link" href="/start-game">Play</a>
+        <a class="block nav-link" href="/contact-us">Contact Us</a>
+        <a class="block nav-link font-bold text-gray-700 hover:text-orange-600 transition" href="/login">دخول</a>
+      </div>
+    </header>
+    <!-- سيكشن البانر -->
+    <section class="m-0 p-0">
+      <div class="ramadan-home-banner relative bg-cover bg-center 
+              min-h-[400px] sm:min-h-[500px] md:min-h-[600px] lg:min-h-[700px] xl:min-h-[800px] 2xl:min-h-[900px]"
+        style="background-image: url('https://seenjeemkw.com/assets/ramadanBanner-CZ6QM_vg.png');">
+        <div class="absolute inset-0 flex justify-between items-start px-4 md:px-8 lg:px-16 2xl:px-32 pt-8">
+          <img src="https://seenjeemkw.com/assets/orange-peach-small-lights-one-pSJh9wwK.webp" alt="Small Lights Left"
+            class="h-28 sm:h-36 md:h-44 lg:h-52 object-contain">
+          <img src="https://seenjeemkw.com/assets/orange-peach-small-lights-one-pSJh9wwK.webp" alt="Small Lights Right"
+            class="h-28 sm:h-36 md:h-44 lg:h-52 object-contain">
+        </div>
+        <div class="relative z-10 flex flex-col items-center text-center">
+          <img src="images/ramadanLogo-BGf8Ij9T.webp" alt="Middle Image"
+            class="h-20 md:h-32 lg:h-36 xl:h-40 2xl:h-48 w-auto mt-20 sm:mt-28 md:mt-32 lg:mt-36">
+          <div class="mt-6">
+            <h2 class="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-cairo font-bold text-white">
+              واجهة خاصة لشهر رمضان
+            </h2>
+            <p class="mt-3 text-lg sm:text-xl md:text-2xl lg:text-3xl font-cairo font-normal text-white">
+              تنزل فيها لعبة مجانية كل يوم
+            </p>
+          </div>
+          <div class="mt-12 md:mt-16 flex flex-col items-center">
+            <div class="text-white font-cairo font-semibold text-lg md:text-2xl">
+              Powered By
+            </div>
+            <img src="images/roomadanLogo.svg" alt="Ramadan Logo" class="h-16 md:h-24 w-auto mt-4">
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="m-0 p-0">
+      <div class="text-center mt-0">
+        <div class="bg-[#FF9249] font-black text-white inline-flex items-center justify-center
+                py-2 sm:py-2.5 md:py-3 xl:py-4
+                px-6 sm:px-8 md:px-10 xl:px-12
+                rounded-b-xl sm:rounded-b-2xl lg:rounded-b-3xl
+                text-lg sm:text-xl md:text-2xl xl:text-3xl">
+          2025 رمضان
+        </div>
+      </div>
+    </section>
+    <section class="px-4 md:px-6 lg:px-10 xl:px-16 py-10">
+
+      <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6 mt-10">
+
+
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white mt-10">
+
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/my-unt.jpg');"></div>
+
+
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            خالتي قماشة
+          </div>
+
+
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الأولى
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+
+
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+
+
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/rmu.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            درب الزلق
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الثانية
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/bohbash.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            بوهباش
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الثالثة
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/kta.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            قطعة ١٣
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الرابعه
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/roka.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            رقية وسبيكة
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقةالخامسه
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/kasd.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            قاصد خير
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة السادسه
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/fata.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            فضه قلبها أبيض
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة السابعه
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+    <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/khrag.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            خرج ولم يعد
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الثامنه
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/dart.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            دارت الأيام
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة التاسعه
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/elsh.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            الشريب بزة
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة العاشره
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/slman.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            سليمان الطيب
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الحاديه عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/elafor.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            العافور
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الثانية عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/aladon.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            على الدنيا السلام
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الثالثه عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/madent.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            مدينة الرياح
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقه الرابعه عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/non.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            الغرباء
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة الخامسه عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/senma.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            سنيمائيات
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة السادسه عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/drs.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            درس خصوصي
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+              الحلقة السابعه عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/qrkun.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            قرقيعان
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة الثامنه عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/soq.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            سوق المقاصيص
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة التاسع عشر
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+<div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/msrhat.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            مسرحيات ٢٠٠٠
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقةالعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/zman.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            زمن الاسكان
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة واحد والعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/dad.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            إلى أبي وأمي مع التحية
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة اثنان والعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+<div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/grah.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            جرح الزمن
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة ثلاثه وعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+<div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/aqdar.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            الأقدار
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة اربعه وعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+        <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/famaily.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            العائلة
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة خمسه وعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+<div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/khtar.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            الخطر معهم
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة سته وعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+<div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/btt.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            فريج صويلح
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة سبعه وعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+<div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/smann.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+
+            ثمن عمرى
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة ثمانيه وعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+<div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/boco.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            بوقلبين
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة تسعه وعشرون
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+ <div class="relative rounded-2xl overflow-visible shadow-lg bg-white  mt-10">
+          <div class="aspect-[4/3] bg-no-repeat bg-cover bg-center rounded-t-2xl"
+            style="background-image: url('images/sadoma.jpg');"></div>
+          <div class="flex items-center justify-center bg-[#fd7646] text-white font-bold h-10 rounded-b-2xl">
+            صادوه
+          </div>
+          <div class="absolute -top-3 left-1/2 transform -translate-x-1/2 flex items-center justify-center gap-2">
+            <button type="button"
+              class="bg-[#fd7646] text-white font-bold text-sm md:text-base py-2 px-9 rounded-[12px]  min-w-[180px] whitespace-nowrap">
+
+              الحلقة الأخيره
+            </button>
+            <img src="images/converted-image.png" alt="icon" class="w-5 h-5 -mr-[8px]">
+          </div>
+          <div class="p-3 mt-3">
+            <button class="w-full text-sm md:text-base xl:text-lg bg-[#11A44C] text-white rounded-full py-2">
+              العب
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="bg-gray-500 mt-20">
+      <div class="container mx-auto py-3 sm:py-5">
+
+
+        <div class="flex items-center justify-between flex-wrap">
+
+          <div class="flex gap-2 items-center">
+            <a href="https://apps.apple.com/in/app/seen-jeem/id6479301314" target="_blank"
+              class="max-4xl:w-[50px] active:scale-110 duration-100">
+              <img src="images/apple-white.svg" alt="App Store" class="w-12 h-12 sm:w-16 sm:h-16">
+            </a>
+            <a href="https://play.google.com/store/apps/details?id=com.eww.seenjeem" target="_blank"
+              class="max-4xl:w-[50px] active:scale-110 duration-100">
+              <img src="images/android-white.svg" alt="Play Store" class="w-12 h-12 sm:w-16 sm:h-16">
+            </a>
+          </div>
+          <div class="flex gap-4 sm:gap-5 items-center horizontal-align_center">
+            <a href="https://www.tiktok.com/@seenjeemkw" target="_blank" rel="noopener"
+              class="max-4xl:w-[50px] active:scale-110 duration-100">
+              <img src="images/tiktok-red.svg" alt="TikTok link" class="w-12 h-12 sm:w-16 sm:h-16">
+            </a>
+            <a href="https://www.instagram.com/seenjeemkw/" target="_blank" rel="noopener"
+              class="max-4xl:w-[50px] active:scale-110 duration-100">
+              <img src="images/instagram-icon.svg" alt="Instagram link" class="w-12 h-12 sm:w-16 sm:h-16">
+            </a>
+          </div>
+        </div> <div
+          class="flex items-center md:flex-row flex-col justify-between max-sm:text-center max-sm:mt-5 mt-2 text-white text-sm sm:text-base">
+          <div>
+            <span>Developed by</span>
+            <a href="https://www.excellentwebworld.com/" target="_blank" class="px-1 underline">
+              Excellent WebWorld
+            </a>
+          </div>
+          <div>
+            © Copyright 2025 Seen Jeem All Rights Reserved
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const menuBtn = document.getElementById("menu-btn");
+        const navMenu = document.getElementById("nav-menu");
+
+        if (menuBtn && navMenu) {
+          menuBtn.addEventListener("click", () => {
+            navMenu.classList.toggle("hidden");
+          });
+        }
+      });
+
+    </script>
+</body>
+
+</html>
